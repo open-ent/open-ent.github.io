@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-11-28T13:20:30.092Z",
+  "generatedAt": "2026-11-28T21:04:13.680Z",
   "target": "https://www.ent-scolaire.fr/",
   "scheduleMinutes": 5,
   "checkTimeoutMs": 12000,
   "current": {
-    "timestamp": "2026-11-28T13:20:30.085Z",
+    "timestamp": "2026-11-28T21:04:13.672Z",
     "isUp": true,
     "httpStatus": 200,
-    "responseTimeMs": 731,
+    "responseTimeMs": 553,
     "error": null
   },
   "totals": {
-    "checks": 680,
-    "up": 662,
+    "checks": 681,
+    "up": 663,
     "down": 2,
     "maintenance": 25
   },
@@ -20,10 +20,10 @@
     "all": 99.695,
     "last24h": 100,
     "last7d": 100,
-    "last30d": 99.231
+    "last30d": 99.225
   },
   "latencyMs": {
-    "latest": 731,
+    "latest": 553,
     "avg": 828,
     "p95": 1490,
     "p99": 1672
