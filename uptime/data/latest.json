@@ -1,29 +1,30 @@
 {
-  "generatedAt": "2026-11-30T09:05:45.764Z",
+  "generatedAt": "2026-11-30T16:08:58.902Z",
   "target": "https://www.ent-scolaire.fr/",
   "scheduleMinutes": 5,
   "checkTimeoutMs": 12000,
   "current": {
-    "timestamp": "2026-11-30T09:05:45.758Z",
+    "timestamp": "2026-11-30T16:08:58.895Z",
     "isUp": true,
     "httpStatus": 200,
-    "responseTimeMs": 516,
-    "error": null
+    "responseTimeMs": 126,
+    "error": null,
+    "maintenance": "2026-11-30-1608-deploy"
   },
   "totals": {
-    "checks": 686,
-    "up": 668,
+    "checks": 687,
+    "up": 669,
     "down": 2,
-    "maintenance": 25
+    "maintenance": 26
   },
   "availability": {
     "all": 99.697,
     "last24h": 100,
     "last7d": 100,
-    "last30d": 99.2
+    "last30d": 99.187
   },
   "latencyMs": {
-    "latest": 516,
+    "latest": 126,
     "avg": 825,
     "p95": 1490,
     "p99": 1672
@@ -53,7 +54,19 @@
     }
   ],
   "maintenance": {
-    "active": null,
+    "active": {
+      "id": "2026-11-30-1608-deploy",
+      "title": "Mise à jour du cahier de textes",
+      "description": "Redémarrage de l'ENT pour une mise à jour. Aucune donnée n'est affectée.",
+      "reason": "",
+      "kind": "deploy",
+      "impact": "full",
+      "components": [],
+      "startsAt": "2026-11-30T16:08:40.149Z",
+      "endsAt": "2026-11-30T16:28:40.149Z",
+      "status": "scheduled",
+      "createdAt": "2026-11-30T16:08:40.149Z"
+    },
     "upcoming": [],
     "recent": [
       {
