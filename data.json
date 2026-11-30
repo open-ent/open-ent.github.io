@@ -1180,7 +1180,7 @@
       "name": "school-planner",
       "group_id": "fr.tech.openent",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/school-planner/actions",
       "releases_url": "https://github.com/open-ent/school-planner/releases",
       "repo_url": "https://github.com/open-ent/school-planner",
@@ -1230,7 +1230,7 @@
       "name": "schoolbook",
       "group_id": "fr.tech.openent",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/schoolbook/actions",
       "releases_url": "https://github.com/open-ent/schoolbook/releases",
       "repo_url": "https://github.com/open-ent/schoolbook",
@@ -1424,7 +1424,7 @@
       "name": "vote",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/vote/actions",
       "releases_url": "https://github.com/open-ent/vote/releases",
       "repo_url": "https://github.com/open-ent/vote",
@@ -1516,16 +1516,16 @@
       "name": "workflowhub",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/workflowhub/actions",
       "releases_url": "https://github.com/open-ent/workflowhub/releases",
       "repo_url": "https://github.com/open-ent/workflowhub",
       "releases": [
         {
-          "tag": "1.8.0",
-          "published_at": "2026-11-27",
-          "body": "Changements depuis 1.7.0 :\n\n- chore(frontend): ré-épingler @open-ent/react 2.5.30-patched républié\n- chore: lockfile aligné sur la republication du socle 2.5.30-patched\n- build: plus de dépôt Maven d'Edifice (ode) — dépendances servies par rct-nexus (ajouté aux réglages de la CI) et GitHub Packages\n- build: bibliothèques du socle en 6.16.14-patched (common, session et broker-* réintégrés dans entcore)\n- fix(frontend): ré-épingler @open-ent/react et client sur les tarballs publiés\n- chore(frontend): retrait du package-lock.json obsolète\n- ci: joindre le fat jar sous le nom normalisé par GitHub (~ → .)\n\nPublié sur rct-nexus (`maven-releases`).\n\n\n## What's Changed\n* Bibliothèques du socle en 6.16.14-patched by @passtech in https://github.com/open-ent/workflowhub/pull/9\n* Plus de dépôt Maven d'Edifice by @passtech in https://github.com/open-ent/workflowhub/pull/10\n\n\n**Full Changelog**: https://github.com/open-ent/workflowhub/compare/1.7.0...1.8.0",
-          "jar_url": "https://github.com/open-ent/workflowhub/releases/download/1.8.0/fr.openent.workflowhub.1.8.0-fat.jar",
+          "tag": "1.12.0",
+          "published_at": "2026-11-30",
+          "body": "Changements depuis 1.11.0 :\n\n- fix(sécurité): le back-office exige un profil d'agent, en plus du droit d'application\n\nPublié sur rct-nexus (`maven-releases`).\n",
+          "jar_url": "https://github.com/open-ent/workflowhub/releases/download/1.12.0/fr.openent.workflowhub.1.12.0-fat.jar",
           "entcore_version": "6.16.14-patched",
           "entcore_libs_version": "6.16.14-patched",
           "openent_frontend": {
@@ -1539,28 +1539,28 @@
           }
         },
         {
-          "tag": "1.7.0",
-          "published_at": "2026-11-04",
-          "body": "Changements depuis 1.6.0 :\n\n- build: chaîne de compilation Node 26 LTS, JDK 25 LTS\n- chore(lock): ré-épingler le socle 2.5.30-patched republié\n- chore(frontend): déclarer pnpm 9 et ré-épingler les @open-ent/* republiés\n- ci: une garde concurrency qui annule les builds de PR périmés [skip ci]\n- ci: jouer les tests de PR sans le profil scala d'app-parent [skip ci]\n\nPublié sur rct-nexus (`maven-releases`).\n",
-          "jar_url": "https://github.com/open-ent/workflowhub/releases/download/1.7.0/fr.openent.workflowhub.1.7.0-fat.jar"
+          "tag": "1.11.0",
+          "published_at": "2026-11-30",
+          "body": "Changements depuis 1.10.0 :\n\n- fix(front): un refus de droit (401) n'est pas une session expirée\n\nPublié sur rct-nexus (`maven-releases`).\n",
+          "jar_url": "https://github.com/open-ent/workflowhub/releases/download/1.11.0/fr.openent.workflowhub.1.11.0-fat.jar"
         },
         {
-          "tag": "1.6.0",
-          "published_at": "2026-10-29",
-          "body": "Portage ArcadeDB (requêtes Cypher sorties du dialecte 2.3), verrou pnpm réaligné sur\nles paquets @open-ent republiés, et charte de provisionnement complétée.\n\nPublié sur rct-nexus (`maven-releases`). Release créée à la main : la CI qui s'en\ncharge habituellement est suspendue, le quota GitHub Actions de l'organisation\nétant épuisé.\n",
-          "jar_url": "https://github.com/open-ent/workflowhub/releases/download/1.6.0/fr.openent.workflowhub.1.6.0-fat.jar"
+          "tag": "1.10.0",
+          "published_at": "2026-11-30",
+          "body": "Changements depuis 1.9.0 :\n\n- fix(front): une page 404 ou 5xx du répartiteur n'est pas une session expirée\n\nPublié sur rct-nexus (`maven-releases`).\n",
+          "jar_url": "https://github.com/open-ent/workflowhub/releases/download/1.10.0/fr.openent.workflowhub.1.10.0-fat.jar"
         },
         {
-          "tag": "1.5.0",
-          "published_at": "2026-10-14",
-          "body": "**Full Changelog**: https://github.com/open-ent/workflowhub/compare/1.4.1...1.5.0",
-          "jar_url": "https://github.com/open-ent/workflowhub/releases/download/1.5.0/fr.openent.workflowhub.1.5.0-fat.jar"
+          "tag": "1.9.0",
+          "published_at": "2026-11-30",
+          "body": "Changements depuis 1.8.0 :\n\n- fix(public): un lien n'ouvre que les dossiers de sa démarche\n- fix(public): la date limite s'applique aussi aux liens personnels\n- chore(frontend): ré-épingler les @open-ent/* republiés (2.5.30-patched) dans le lockfile\n\nPublié sur rct-nexus (`maven-releases`).\n",
+          "jar_url": "https://github.com/open-ent/workflowhub/releases/download/1.9.0/fr.openent.workflowhub.1.9.0-fat.jar"
         },
         {
-          "tag": "1.4.1",
-          "published_at": "2026-10-08",
-          "body": "**Full Changelog**: https://github.com/open-ent/workflowhub/compare/1.4.0...1.4.1\n\n**Full Changelog**: https://github.com/open-ent/workflowhub/compare/1.4.0...1.4.1\n\n**Full Changelog**: https://github.com/open-ent/workflowhub/compare/1.4.0...1.4.1\n\n**Full Changelog**: https://github.com/open-ent/workflowhub/compare/1.4.0...1.4.1",
-          "jar_url": "https://github.com/open-ent/workflowhub/releases/download/1.4.1/fr.openent.workflowhub.1.4.1-fat.jar"
+          "tag": "1.8.0",
+          "published_at": "2026-11-27",
+          "body": "Changements depuis 1.7.0 :\n\n- chore(frontend): ré-épingler @open-ent/react 2.5.30-patched républié\n- chore: lockfile aligné sur la republication du socle 2.5.30-patched\n- build: plus de dépôt Maven d'Edifice (ode) — dépendances servies par rct-nexus (ajouté aux réglages de la CI) et GitHub Packages\n- build: bibliothèques du socle en 6.16.14-patched (common, session et broker-* réintégrés dans entcore)\n- fix(frontend): ré-épingler @open-ent/react et client sur les tarballs publiés\n- chore(frontend): retrait du package-lock.json obsolète\n- ci: joindre le fat jar sous le nom normalisé par GitHub (~ → .)\n\nPublié sur rct-nexus (`maven-releases`).\n\n\n## What's Changed\n* Bibliothèques du socle en 6.16.14-patched by @passtech in https://github.com/open-ent/workflowhub/pull/9\n* Plus de dépôt Maven d'Edifice by @passtech in https://github.com/open-ent/workflowhub/pull/10\n\n\n**Full Changelog**: https://github.com/open-ent/workflowhub/compare/1.7.0...1.8.0",
+          "jar_url": "https://github.com/open-ent/workflowhub/releases/download/1.8.0/fr.openent.workflowhub.1.8.0-fat.jar"
         }
       ]
     },
@@ -1654,7 +1654,7 @@
       "name": "video",
       "group_id": "fr.tech.openent",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/video/actions",
       "releases_url": "https://github.com/open-ent/video/releases",
       "repo_url": "https://github.com/open-ent/video",
@@ -1714,7 +1714,7 @@
         {
           "tag": "5.3.8-patched",
           "published_at": "2026-10-07",
-          "body": "**Full Changelog**: https://github.com/open-ent/ressource-aggregator/commits/5.3.8-patched\n\n**Full Changelog**: https://github.com/open-ent/ressource-aggregator/commits/5.3.8-patched\n\n**Full Changelog**: https://github.com/open-ent/ressource-aggregator/commits/5.3.8-patched\n\n**Full Changelog**: https://github.com/open-ent/ressource-aggregator/commits/5.3.8-patched\n\n**Full Changelog**: https://github.com/open-ent/ressource-aggregator/commits/5.3.8-patched\n\n**Full Changelog**: https://github.com/open-ent/ressource-aggregator/commits/5.3.8-patched\n\n**Full Changelog**: https://github.com/open-ent/ressource-aggregator/commits/5.3.8-patched\n\n**Full Changelog**: https://github.com/open-ent/ressource-aggregator/commits/5.3.8-patched\n\n**Full Changelog**: https://github.com/open-ent/ressource-aggregator/commits/5.3.8-patched\n\n**Full Changelog**: https://github.com/open-ent/ressource-aggregator/commits/5.3.8-patched\n\n**Full Changelog**: https://github.com/open-ent/ressource-aggregator/commits/5.3.8-patched\n\n**Full Changelog**: https://github.com/open-ent/ressource-aggregator/commits/5.3.8-patched\n\n**Full Changelog**: https://github.com/open-ent/ressource-aggregator/commits/5.3.8-patched\n\n**Full Changelog**: https://github.com/open-ent/ressource-aggregator/commits/5.3.8-patched",
+          "body": "**Full Changelog**: https://github.com/open-ent/ressource-aggregator/commits/5.3.8-patched",
           "jar_url": "https://github.com/open-ent/ressource-aggregator/releases/download/5.3.8-patched/fr.openent.mediacentre.5.3.8-patched-fat.jar",
           "entcore_version": "6.16.14-patched",
           "entcore_libs_version": "6.16.14-patched",
@@ -1748,7 +1748,7 @@
         {
           "tag": "2.2.4-patched",
           "published_at": "2026-10-07",
-          "body": "**Full Changelog**: https://github.com/open-ent/vie-scolaire/commits/2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/commits/2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/commits/2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched\n\n**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched",
+          "body": "**Full Changelog**: https://github.com/open-ent/vie-scolaire/compare/2.1.5-patched...2.2.4-patched",
           "jar_url": "https://github.com/open-ent/vie-scolaire/releases/download/2.2.4-patched/fr.openent.viescolaire.2.2.4-patched-fat.jar",
           "entcore_version": "6.16.14-patched",
           "entcore_libs_version": "6.16.14-patched",
@@ -1782,7 +1782,7 @@
         {
           "tag": "3.2.7-patched",
           "published_at": "2026-10-10",
-          "body": "**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/edt/pull/3\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/edt/pull/3\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/edt/pull/3\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/edt/pull/3\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/edt/pull/3\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/edt/pull/3\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/edt/pull/3\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/edt/pull/3\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/edt/pull/3\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/edt/pull/3\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/edt/pull/3\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/edt/pull/3\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/edt/pull/3\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/edt/pull/3\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/edt/pull/3\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/edt/pull/3\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/edt/pull/3\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/edt/pull/3\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/edt/pull/3\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/edt/pull/3\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/edt/pull/3\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/edt/pull/3\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched",
+          "body": "## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/edt/pull/3\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/edt/pull/3\n\n**Full Changelog**: https://github.com/open-ent/edt/compare/3.1.4-patched...3.2.7-patched",
           "jar_url": "https://github.com/open-ent/edt/releases/download/3.2.7-patched/fr.cgi.edt.3.2.7-patched-fat.jar",
           "entcore_version": "6.16.14-patched",
           "entcore_libs_version": "6.16.14-patched",
@@ -1816,7 +1816,7 @@
         {
           "tag": "2.2.10-patched",
           "published_at": "2026-10-07",
-          "body": "**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/presences/pull/12\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/presences/pull/12\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/presences/pull/12\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/presences/pull/12\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/presences/pull/12\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/presences/pull/12\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/presences/pull/12\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/presences/pull/12\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/presences/pull/12\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/presences/pull/12\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/presences/pull/12\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/presences/pull/12\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched\n\n## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/presences/pull/12\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/presences/pull/12\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched",
+          "body": "## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/presences/pull/12\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/presences/pull/12\n\n**Full Changelog**: https://github.com/open-ent/presences/commits/2.2.10-patched",
           "jar_url": "https://github.com/open-ent/presences/releases/download/2.2.10-patched/fr.openent.incidents.2.2.10-patched-fat.jar",
           "entcore_version": "6.16.14-patched",
           "entcore_libs_version": "6.16.14-patched",
@@ -2174,6 +2174,6 @@
       "releases": []
     }
   ],
-  "generated_at": "29/11/2026 à 11:46 UTC",
-  "generated_at_iso": "2026-11-29T11:46:23Z"
+  "generated_at": "30/11/2026 à 13:21 UTC",
+  "generated_at_iso": "2026-11-30T13:21:12Z"
 }
