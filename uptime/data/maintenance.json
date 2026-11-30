@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:08:40.149Z",
+  "updatedAt": "2026-11-30T16:11:09.278Z",
   "windows": [
     {
       "id": "2026-09-09-1033-reboot",
@@ -361,8 +361,8 @@
       "impact": "full",
       "components": [],
       "startsAt": "2026-11-30T16:08:40.149Z",
-      "endsAt": "2026-11-30T16:28:40.149Z",
-      "status": "scheduled",
+      "endsAt": "2026-11-30T16:11:09.278Z",
+      "status": "completed",
       "createdAt": "2026-11-30T16:08:40.149Z"
     }
   ]
