@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-# Generated at 2026-12-01T11:02:47.330Z
+# Generated at 2026-12-02T08:48:30.069Z
