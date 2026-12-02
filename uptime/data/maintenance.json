@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:58:05.458Z",
+  "updatedAt": "2026-12-02T21:53:55.789Z",
   "windows": [
     {
       "id": "2026-09-09-1033-reboot",
@@ -377,6 +377,19 @@
       "endsAt": "2026-12-02T15:58:05.458Z",
       "status": "completed",
       "createdAt": "2026-12-02T15:55:26.412Z"
+    },
+    {
+      "id": "2026-12-02-2153-deploy",
+      "title": "Mise à jour de l'ENT",
+      "description": "Redémarrage de l'ENT pour une mise à jour. Aucune donnée n'est affectée.",
+      "reason": "",
+      "kind": "deploy",
+      "impact": "full",
+      "components": [],
+      "startsAt": "2026-12-02T21:53:55.789Z",
+      "endsAt": "2026-12-02T22:13:55.789Z",
+      "status": "scheduled",
+      "createdAt": "2026-12-02T21:53:55.789Z"
     }
   ]
 }
