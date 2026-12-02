@@ -1,15 +1,4 @@
 {
- "checked_at": "2026-12-02T15:50:36Z",
- "builds": [
-  {
-   "repo": "open-ent/entcore-v2",
-   "run_id": 46915055003,
-   "workflow": "Build & Publish to GitHub Packages",
-   "status": "in_progress",
-   "branch": "6.16.14-patched-dev",
-   "event": "push",
-   "started_at": "2026-12-02T15:28:42Z",
-   "url": "https://github.com/open-ent/entcore-v2/actions/runs/46915055003"
-  }
- ]
+ "checked_at": "2026-12-02T15:53:48Z",
+ "builds": []
 }
