@@ -493,7 +493,7 @@
       "name": "blog",
       "group_id": "org.entcore",
       "section": "apps",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/blog/actions",
       "releases_url": "https://github.com/open-ent/blog/releases",
       "repo_url": "https://github.com/open-ent/blog",
@@ -533,7 +533,7 @@
       "name": "diary",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/cahier-de-textes/actions",
       "releases_url": "https://github.com/open-ent/cahier-de-textes/releases",
       "repo_url": "https://github.com/open-ent/cahier-de-textes",
@@ -613,7 +613,7 @@
       "name": "chat-nats",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/chat-nats/actions",
       "releases_url": "https://github.com/open-ent/chat-nats/releases",
       "repo_url": "https://github.com/open-ent/chat-nats",
@@ -705,7 +705,7 @@
       "name": "collaborativewall",
       "group_id": "net.atos",
       "section": "apps",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/collaborative-wall/actions",
       "releases_url": "https://github.com/open-ent/collaborative-wall/releases",
       "repo_url": "https://github.com/open-ent/collaborative-wall",
@@ -745,7 +745,7 @@
       "name": "competences",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/competences/actions",
       "releases_url": "https://github.com/open-ent/competences/releases",
       "repo_url": "https://github.com/open-ent/competences",
@@ -813,7 +813,7 @@
       "name": "explorer",
       "group_id": "com.opendigitaleducation",
       "section": "apps",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/explorer/actions",
       "releases_url": "https://github.com/open-ent/explorer/releases",
       "repo_url": "https://github.com/open-ent/explorer",
@@ -1648,16 +1648,16 @@
       "name": "video",
       "group_id": "fr.tech.openent",
       "section": "apps",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/video/actions",
       "releases_url": "https://github.com/open-ent/video/releases",
       "repo_url": "https://github.com/open-ent/video",
       "releases": [
         {
-          "tag": "0.9.1",
-          "published_at": "2026-11-27",
-          "body": "Changements depuis 0.9.0-dev :\n\n\nPublié sur rct-nexus (`maven-releases`).\n\n\n**Full Changelog**: https://github.com/open-ent/video/compare/0.9.0...0.9.1",
-          "jar_url": "https://github.com/open-ent/video/releases/download/0.9.1/fr.tech.openent.video.0.9.1-fat.jar",
+          "tag": "0.10.0",
+          "published_at": "2026-12-08",
+          "body": "**Full Changelog**: https://github.com/open-ent/video/compare/0.9.1...0.10.0",
+          "jar_url": "https://github.com/open-ent/video/releases/download/0.10.0/fr.tech.openent.video.0.10.0-fat.jar",
           "entcore_version": "6.16.14-patched",
           "entcore_libs_version": "6.16.14-patched",
           "openent_frontend": {
@@ -1669,6 +1669,12 @@
               "2.5.30-patched"
             ]
           }
+        },
+        {
+          "tag": "0.9.1",
+          "published_at": "2026-11-27",
+          "body": "Changements depuis 0.9.0-dev :\n\n\nPublié sur rct-nexus (`maven-releases`).\n\n\n**Full Changelog**: https://github.com/open-ent/video/compare/0.9.0...0.9.1",
+          "jar_url": "https://github.com/open-ent/video/releases/download/0.9.1/fr.tech.openent.video.0.9.1-fat.jar"
         },
         {
           "tag": "0.9.0-dev",
@@ -1687,12 +1693,6 @@
           "published_at": "2026-10-29",
           "body": "Portage ArcadeDB : les requêtes Cypher sortent du dialecte 2.3 et sont comprises\npar Neo4j comme par ArcadeDB.\n\nPublié sur rct-nexus (`maven-releases`). Release créée à la main : la CI qui s'en\ncharge habituellement est suspendue, le quota GitHub Actions de l'organisation\nétant épuisé.\n\n\n**Full Changelog**: https://github.com/open-ent/video/compare/0.6.1...0.8.0",
           "jar_url": "https://github.com/open-ent/video/releases/download/0.8.0/fr.tech.openent.video.0.8.0-fat.jar"
-        },
-        {
-          "tag": "0.7.0",
-          "published_at": "2026-10-14",
-          "body": "**Full Changelog**: https://github.com/open-ent/video/compare/0.6.1...0.7.0",
-          "jar_url": "https://github.com/open-ent/video/releases/download/0.7.0/fr.tech.openent.video.0.7.0-fat.jar"
         }
       ]
     },
@@ -2040,7 +2040,7 @@
       "name": "lool",
       "group_id": "fr.openent",
       "section": "connectors",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/lool-connector/actions",
       "releases_url": "https://github.com/open-ent/lool-connector/releases",
       "repo_url": "https://github.com/open-ent/lool-connector",
@@ -2162,6 +2162,6 @@
       "releases": []
     }
   ],
-  "generated_at": "07/12/2026 à 13:03 UTC",
-  "generated_at_iso": "2026-12-07T13:03:14Z"
+  "generated_at": "08/12/2026 à 14:11 UTC",
+  "generated_at_iso": "2026-12-08T14:11:40Z"
 }
