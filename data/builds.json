@@ -1,4 +1,15 @@
 {
- "checked_at": "2026-12-05T23:47:52Z",
- "builds": []
+ "checked_at": "2026-12-10T16:02:00Z",
+ "builds": [
+  {
+   "repo": "open-ent/wiki",
+   "run_id": 48587304719,
+   "workflow": "Build & Publish Fat Mod",
+   "status": "in_progress",
+   "branch": "3.6.16-patched",
+   "event": "push",
+   "started_at": "2026-12-10T16:00:47Z",
+   "url": "https://github.com/open-ent/wiki/actions/runs/48587304719"
+  }
+ ]
 }
