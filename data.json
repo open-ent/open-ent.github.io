@@ -745,7 +745,7 @@
       "name": "competences",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/competences/actions",
       "releases_url": "https://github.com/open-ent/competences/releases",
       "repo_url": "https://github.com/open-ent/competences",
@@ -1656,7 +1656,7 @@
         {
           "tag": "0.10.0",
           "published_at": "2026-12-08",
-          "body": "**Full Changelog**: https://github.com/open-ent/video/compare/0.9.1...0.10.0",
+          "body": "## What's Changed\n* Mode propositions d'orthographe, protection des originaux et copies by @JMLPassTech in https://github.com/open-ent/video/pull/15\n\n## New Contributors\n* @JMLPassTech made their first contribution in https://github.com/open-ent/video/pull/15\n\n**Full Changelog**: https://github.com/open-ent/video/compare/0.9.1...0.10.0",
           "jar_url": "https://github.com/open-ent/video/releases/download/0.10.0/fr.tech.openent.video.0.10.0-fat.jar",
           "entcore_version": "6.16.14-patched",
           "entcore_libs_version": "6.16.14-patched",
@@ -2162,6 +2162,6 @@
       "releases": []
     }
   ],
-  "generated_at": "09/12/2026 à 16:21 UTC",
-  "generated_at_iso": "2026-12-09T16:21:20Z"
+  "generated_at": "10/12/2026 à 17:57 UTC",
+  "generated_at_iso": "2026-12-10T17:57:44Z"
 }
