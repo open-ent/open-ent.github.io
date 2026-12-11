@@ -28,18 +28,18 @@ function setCurrentStatus(summary) {
   if (isUp === false && summary?.current?.maintenance) {
     statusText.textContent = 'Maintenance en cours';
     dot.style.background = 'var(--maint)';
-    dot.style.boxShadow = '0 0 0 0 rgba(62, 166, 255, 0.75)';
+    dot.style.boxShadow = '0 0 0 0 rgba(47, 69, 197, 0.6)';
     return;
   }
 
   if (isUp === true) {
     statusText.textContent = `Operationnel (${summary.current.httpStatus})`;
     dot.style.background = 'var(--up)';
-    dot.style.boxShadow = '0 0 0 0 rgba(39, 208, 125, 0.7)';
+    dot.style.boxShadow = '0 0 0 0 rgba(35, 135, 90, 0.6)';
   } else if (isUp === false) {
     statusText.textContent = `Incident en cours (${summary.current.httpStatus ?? 'ERR'})`;
     dot.style.background = 'var(--down)';
-    dot.style.boxShadow = '0 0 0 0 rgba(255, 77, 109, 0.75)';
+    dot.style.boxShadow = '0 0 0 0 rgba(200, 55, 43, 0.6)';
   } else {
     statusText.textContent = 'En attente de donnees';
   }
@@ -72,7 +72,7 @@ function drawLatencyChart(history) {
   const latencies = points.map((p) => p.responseTimeMs).filter((x) => Number.isFinite(x));
 
   if (!latencies.length) {
-    ctx.fillStyle = '#bfd0ef';
+    ctx.fillStyle = '#586179';
     ctx.font = '16px Space Grotesk, sans-serif';
     ctx.fillText('Pas assez de mesures pour afficher la courbe', 24, 40);
     return;
@@ -81,7 +81,7 @@ function drawLatencyChart(history) {
   const max = Math.max(...latencies, 1);
   const min = Math.min(...latencies, 0);
 
-  ctx.strokeStyle = 'rgba(191, 208, 239, 0.18)';
+  ctx.strokeStyle = 'rgba(23, 32, 51, 0.08)';
   ctx.lineWidth = 1;
   for (let i = 1; i <= 4; i += 1) {
     const y = (height / 5) * i;
@@ -100,7 +100,7 @@ function drawLatencyChart(history) {
     else ctx.lineTo(x, y);
   });
 
-  ctx.strokeStyle = '#3ea6ff';
+  ctx.strokeStyle = '#2f45c5';
   ctx.lineWidth = 2;
   ctx.stroke();
 }

@@ -333,6 +333,11 @@
       h1 { font-size: 1.3rem; }
     }
   </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=Roboto:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="./theme.css">
+  <meta name="theme-color" content="#2f45c5">
 </head>
 <body>
 <div data-openent-uptime-link style="position:fixed;top:16px;right:16px;z-index:9999;font-family:Segoe UI,Tahoma,sans-serif;">
@@ -554,7 +559,7 @@
     const INFRA_X = ENTCORE_X + ENTCORE_W + SEC_GAP;
     const ARROW_H = 42;
 
-    const dotColor = s => s === 'success' ? '#22c55e' : s === 'failure' ? '#ef4444' : '#6b7280';
+    const dotColor = s => s === 'success' ? '#23875a' : s === 'failure' ? '#c8372b' : '#9aa1b2';
 
     function layoutChips(mods, x0, y0, w) {
       const innerW = w - PAD * 2;
@@ -568,11 +573,11 @@
         svg += `<a class="arch-chip" href="#module-${m.name}">
           <title>${m.group_id} / ${m.name} ${t('index.archDetail')}</title>
           <rect x="${cx}" y="${cy}" width="${CW}" height="${CH}" rx="5"
-                fill="#0d0f18" stroke="#2e3354" stroke-width="1"/>
+                fill="#faf8f4" stroke="#e6e1d7" stroke-width="1"/>
           ${BUILDS[repoOf(m)]
-            ? (q => `<circle class="arch-building" cx="${cx+10}" cy="${cy+13}" r="4" fill="${q ? '#f59e0b' : '#38bdf8'}"><title>${t(q ? 'index.queued' : 'index.building')}</title></circle>`)(BUILDS[repoOf(m)].status !== 'in_progress')
+            ? (q => `<circle class="arch-building" cx="${cx+10}" cy="${cy+13}" r="4" fill="${q ? '#a86a12' : '#1f7fb8'}"><title>${t(q ? 'index.queued' : 'index.building')}</title></circle>`)(BUILDS[repoOf(m)].status !== 'in_progress')
             : `<circle cx="${cx+10}" cy="${cy+13}" r="3.5" fill="${dotColor(m.ci_status)}"/>`}
-          <text x="${cx+20}" y="${cy+17}" font-size="10.5" fill="#c4cde0"
+          <text x="${cx+20}" y="${cy+17}" font-size="10.5" fill="#172033"
                 font-family="ui-monospace,SFMono-Regular,'SF Mono','Fira Code',monospace">${name}</text>
         </a>`;
       });
@@ -585,7 +590,7 @@
                     fill="${stroke}" fill-opacity="0.05" stroke="${stroke}"
                     stroke-opacity="0.35" stroke-width="1.5"/>
               <text x="${x+PAD}" y="${y+PAD+13}" font-size="9.5" font-weight="700" fill="${stroke}"
-                    font-family="Inter,system-ui,sans-serif" letter-spacing="0.11em">${label}</text>`;
+                    font-family="Roboto,system-ui,sans-serif" letter-spacing="0.11em">${label}</text>`;
     }
 
     const appsC    = layoutChips(g.apps        || [], 0,          0,     W);
@@ -609,34 +614,34 @@
 
     document.getElementById('arch-svg').innerHTML = `
 <svg viewBox="0 0 ${W} ${TOTAL_H + 6}" xmlns="http://www.w3.org/2000/svg"
-     style="width:100%;display:block;background:#0b0d14;border-radius:14px;padding:16px;box-sizing:border-box">
+     style="width:100%;display:block;background:#fff;border:1px solid #e6e1d7;border-radius:16px;padding:16px;box-shadow:0 1px 2px rgba(23,32,51,.05),0 8px 24px -12px rgba(23,32,51,.18);box-sizing:border-box">
   <defs>
     <marker id="ah" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
-      <polygon points="0 0,7 2.5,0 5" fill="#3d4875"/>
+      <polygon points="0 0,7 2.5,0 5" fill="#a8a294"/>
     </marker>
   </defs>
 
   <!-- Dependency arrow: Apps → Entcore -->
   <path d="M ${ax} ${ay} C ${ax} ${my}, ${bx} ${my}, ${bx} ${by}"
-        fill="none" stroke="#3d4875" stroke-width="1.5" stroke-dasharray="5,3"
+        fill="none" stroke="#a8a294" stroke-width="1.5" stroke-dasharray="5,3"
         marker-end="url(#ah)"/>
 
   <!-- Side connectors: Entcore ↔ Connectors & Infra -->
   <line x1="${connMidX}" y1="${entcoreMidY}" x2="${entcoreLeftX}" y2="${entcoreMidY}"
-        stroke="#3d4875" stroke-width="1" stroke-dasharray="4,3"/>
+        stroke="#a8a294" stroke-width="1" stroke-dasharray="4,3"/>
   <line x1="${entcoreRightX}" y1="${entcoreMidY}" x2="${infraMidX}" y2="${entcoreMidY}"
-        stroke="#3d4875" stroke-width="1" stroke-dasharray="4,3"/>
+        stroke="#a8a294" stroke-width="1" stroke-dasharray="4,3"/>
 
   <!-- Applications -->
-  ${secBox(0, 0, W, APPS_H, '#4f8ef7', t('arch.apps'))}
+  ${secBox(0, 0, W, APPS_H, '#2f45c5', t('arch.apps'))}
   ${appsC.svg}
 
   <!-- Connectors -->
-  ${secBox(0, MID_Y, CONN_W, MID_H, '#818cf8', t('arch.connectors'))}
+  ${secBox(0, MID_Y, CONN_W, MID_H, '#7446c9', t('arch.connectors'))}
   ${connC.svg}
 
   <!-- Entcore -->
-  ${secBox(ENTCORE_X, MID_Y, ENTCORE_W, MID_H, '#f59e0b', t('arch.entcore'))}
+  ${secBox(ENTCORE_X, MID_Y, ENTCORE_W, MID_H, '#a86a12', t('arch.entcore'))}
   ${entcoreC.svg}
 
   <!-- Infrastructure -->

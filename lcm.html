@@ -153,6 +153,11 @@
       .row-badge { margin-left: 0; }
     }
   </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=Roboto:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="./theme.css">
+  <meta name="theme-color" content="#2f45c5">
 </head>
 <body>
 
@@ -214,7 +219,7 @@
   var DATA = null;
   var TODAY = new Date();
   var STATUS_ORDER = ['expired', 'urgent', 'watch', 'ok', 'rolling'];
-  var COLORS = { expired: '#ef4444', urgent: '#f97316', watch: '#eab308', ok: '#22c55e', rolling: '#4f8ef7' };
+  var COLORS = { expired: '#ef4444', urgent: '#f97316', watch: '#ca8a04', ok: '#22c55e', rolling: '#2f45c5' };
 
   function esc(s) {
     return String(s == null ? '' : s)
@@ -314,20 +319,20 @@
       if (tick < start || tick > end) continue;
       var tx = x(tick);
       svg += '<line x1="' + tx + '" y1="' + (TOP - 14) + '" x2="' + tx + '" y2="' + (H - 10) +
-             '" stroke="#2e3354" stroke-width="1"/>';
-      svg += '<text x="' + (tx + 5) + '" y="' + (TOP - 18) + '" fill="#8892aa" font-size="11" font-family="var(--font)">' + y + '</text>';
+             '" stroke="#e6e1d7" stroke-width="1"/>';
+      svg += '<text x="' + (tx + 5) + '" y="' + (TOP - 18) + '" fill="#586179" font-size="11" font-family="var(--font)">' + y + '</text>';
     }
 
     // Repère « aujourd'hui »
     svg += '<line x1="' + xToday + '" y1="' + (TOP - 14) + '" x2="' + xToday + '" y2="' + (H - 10) +
-           '" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="3 3" opacity=".7"/>';
-    svg += '<text x="' + xToday + '" y="' + (TOP - 33) + '" fill="#e2e8f0" font-size="10.5" text-anchor="middle" ' +
+           '" stroke="#172033" stroke-width="1.5" stroke-dasharray="3 3" opacity=".7"/>';
+    svg += '<text x="' + xToday + '" y="' + (TOP - 33) + '" fill="#172033" font-size="10.5" text-anchor="middle" ' +
            'font-family="var(--font)">' + esc(t('lcm.today')) + '</text>';
 
     var yPos = TOP;
     items.forEach(function (it) {
       if (it.group) {
-        svg += '<text x="8" y="' + (yPos + 19) + '" fill="#8892aa" font-size="10.5" font-weight="600" ' +
+        svg += '<text x="8" y="' + (yPos + 19) + '" fill="#586179" font-size="10.5" font-weight="600" ' +
                'letter-spacing=".07em" font-family="var(--font)">' + esc(it.group.toUpperCase()) + '</text>';
         yPos += GRP;
         return;
@@ -353,11 +358,11 @@
       var name = c.nameEn && I18N.lang === 'en' ? c.nameEn : c.name;
       svg += '<g><title>' + esc(name + ' ' + (c.version || '') + ' · ' + title) + '</title>';
       svg += '<rect x="0" y="' + yPos + '" width="' + W + '" height="' + ROW + '" fill="transparent"/>';
-      svg += '<text x="20" y="' + (cy + 4) + '" fill="#e2e8f0" font-size="12" font-family="var(--font)">' + esc(name) + '</text>';
-      svg += '<text x="' + (PAD_L - 12) + '" y="' + (cy + 4) + '" fill="#8892aa" font-size="11" text-anchor="end" ' +
+      svg += '<text x="20" y="' + (cy + 4) + '" fill="#172033" font-size="12" font-family="var(--font)">' + esc(name) + '</text>';
+      svg += '<text x="' + (PAD_L - 12) + '" y="' + (cy + 4) + '" fill="#586179" font-size="11" text-anchor="end" ' +
              'font-family="var(--mono)">' + esc(c.version || '') + '</text>';
       svg += '<line x1="' + PAD_L + '" y1="' + cy + '" x2="' + (PAD_L + plotW) + '" y2="' + cy +
-             '" stroke="#22263a" stroke-width="1"/>';
+             '" stroke="#f2efe8" stroke-width="1"/>';
       if (st === 'rolling') {
         svg += '<rect x="' + x1 + '" y="' + (cy - 5) + '" width="' + Math.max(2, x2 - x1) + '" height="10" rx="5" fill="url(#fade)"/>';
       } else {

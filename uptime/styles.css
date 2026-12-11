@@ -1,15 +1,18 @@
 :root {
-  --bg: #08111f;
-  --bg2: #0f2240;
-  --panel: rgba(255, 255, 255, 0.08);
-  --panel-border: rgba(255, 255, 255, 0.2);
-  --text: #eef4ff;
-  --muted: #bfd0ef;
-  --up: #27d07d;
-  --down: #ff4d6d;
-  --warn: #ffb800;
-  --accent: #3ea6ff;
-  --maint: #3ea6ff;
+  /* Charte du site public d'exercices (exercices.ent-scolaire.fr) et du tableau de bord open-ent.github.io */
+  --bg: #faf8f4;
+  --bg2: #f2efe8;
+  --panel: #ffffff;
+  --panel-border: #e6e1d7;
+  --text: #172033;
+  --muted: #586179;
+  --up: #23875a;
+  --down: #c8372b;
+  --warn: #a86a12;
+  --accent: #2f45c5;
+  --maint: #2f45c5;
+  --mark: #ffd54a;
+  --shadow: 0 1px 2px rgba(23, 32, 51, 0.05), 0 8px 24px -12px rgba(23, 32, 51, 0.18);
 }
 
 * { box-sizing: border-box; }
@@ -23,15 +26,16 @@
 html, body {
   margin: 0;
   min-height: 100%;
-  font-family: "Space Grotesk", "Segoe UI", Tahoma, sans-serif;
+  font-family: Roboto, system-ui, -apple-system, sans-serif;
   color: var(--text);
   background:
-    radial-gradient(1200px 500px at 10% -10%, #2455a3 0%, transparent 65%),
-    radial-gradient(900px 400px at 90% 0%, #20487f 0%, transparent 70%),
-    linear-gradient(180deg, var(--bg2), var(--bg));
+    radial-gradient(900px 380px at 92% -10%, #e6e9fd, transparent 65%),
+    radial-gradient(700px 320px at 0% 0%, #fff1cc, transparent 70%),
+    var(--bg);
 }
 
-.bg-shape {
+.bg-shape { display: none; }
+.bg-shape-off {
   position: fixed;
   border-radius: 50%;
   filter: blur(70px);
@@ -66,8 +70,8 @@ html, body {
 .glass {
   background: var(--panel);
   border: 1px solid var(--panel-border);
-  border-radius: 20px;
-  backdrop-filter: blur(8px);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
 }
 
 .hero {
@@ -101,7 +105,8 @@ h1 {
 .status-pulse {
   padding: 12px 16px;
   border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.28);
+  border: 1px solid var(--panel-border);
+  background: #fff;
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -113,7 +118,7 @@ h1 {
   height: 12px;
   border-radius: 50%;
   background: var(--warn);
-  box-shadow: 0 0 0 0 rgba(255, 184, 0, 0.6);
+  box-shadow: 0 0 0 0 rgba(168, 106, 18, 0.6);
   animation: pulse 1.7s infinite;
 }
 
@@ -176,7 +181,7 @@ h1 {
   width: 100%;
   height: auto;
   border-radius: 12px;
-  background: rgba(8, 17, 31, 0.5);
+  background: var(--bg);
 }
 
 .uptime-bar {
@@ -188,7 +193,7 @@ h1 {
 .uptime-cell {
   height: 12px;
   border-radius: 2px;
-  background: rgba(255, 255, 255, 0.18);
+  background: #e6e1d7;
 }
 
 .uptime-cell.up { background: var(--up); }
@@ -220,14 +225,14 @@ h1 {
   margin-bottom: 16px;
   padding: 18px 20px;
   border-radius: 20px;
-  border: 1px solid rgba(62, 166, 255, 0.45);
-  background: linear-gradient(135deg, rgba(62, 166, 255, 0.18), rgba(62, 166, 255, 0.06));
+  border: 1px solid rgba(47, 69, 197, 0.45);
+  background: linear-gradient(135deg, rgba(47, 69, 197, 0.18), rgba(47, 69, 197, 0.06));
   animation: rise 380ms ease;
 }
 
 .maint-banner.is-active {
-  border-color: rgba(62, 166, 255, 0.75);
-  box-shadow: 0 0 0 1px rgba(62, 166, 255, 0.25), 0 14px 40px -18px rgba(62, 166, 255, 0.9);
+  border-color: rgba(47, 69, 197, 0.75);
+  box-shadow: 0 0 0 1px rgba(47, 69, 197, 0.25), 0 14px 40px -18px rgba(47, 69, 197, 0.9);
 }
 
 .maint-icon {
@@ -237,8 +242,8 @@ h1 {
   border-radius: 12px;
   display: grid;
   place-items: center;
-  background: rgba(62, 166, 255, 0.2);
-  border: 1px solid rgba(62, 166, 255, 0.4);
+  background: rgba(47, 69, 197, 0.2);
+  border: 1px solid rgba(47, 69, 197, 0.4);
   color: var(--maint);
 }
 
@@ -272,7 +277,7 @@ h1 {
   color: var(--text);
 }
 
-.maint-item.is-active { border-color: rgba(62, 166, 255, 0.55); }
+.maint-item.is-active { border-color: rgba(47, 69, 197, 0.55); }
 
 .tag {
   display: inline-block;
@@ -285,9 +290,9 @@ h1 {
   margin-right: 8px;
   vertical-align: 1px;
 }
-.tag-active { background: rgba(62, 166, 255, 0.22); color: var(--maint); }
-.tag-upcoming { background: rgba(255, 184, 0, 0.18); color: var(--warn); }
-.tag-past { background: rgba(255, 255, 255, 0.1); color: var(--muted); }
+.tag-active { background: rgba(47, 69, 197, 0.22); color: var(--maint); }
+.tag-upcoming { background: #fff3d6; color: var(--warn); }
+.tag-past { background: var(--bg2); color: var(--muted); }
 .tag-cancelled { background: rgba(255, 77, 109, 0.16); color: var(--down); }
 
 .incidents-list {
@@ -301,8 +306,8 @@ h1 {
 .incident {
   padding: 10px 12px;
   border-radius: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  background: rgba(8, 17, 31, 0.5);
+  border: 1px solid var(--panel-border);
+  background: var(--bg);
 }
 
 .incident-title {
@@ -318,9 +323,9 @@ h1 {
 }
 
 @keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgba(255, 184, 0, 0.7); }
-  70% { box-shadow: 0 0 0 12px rgba(255, 184, 0, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(255, 184, 0, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(168, 106, 18, 0.6); }
+  70% { box-shadow: 0 0 0 12px rgba(168, 106, 18, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(168, 106, 18, 0); }
 }
 
 @keyframes rise {
@@ -340,3 +345,9 @@ h1 {
   .metrics { grid-template-columns: 1fr; }
   .uptime-bar { grid-template-columns: repeat(24, 1fr); }
 }
+
+/* Titres en Comfortaa, comme le site d'exercices */
+h1, h2, h3, .metric p { font-family: Comfortaa, system-ui, sans-serif; letter-spacing: -0.01em; }
+h1 { font-weight: 700; }
+.eyebrow { color: var(--accent); font-weight: 600; }
+::selection { background: var(--mark); color: var(--text); }

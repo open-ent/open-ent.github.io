@@ -1,0 +1,306 @@
+/*
+ * Thème partagé des pages open-ent.github.io, aligné sur le site public d'exercices
+ * (exercices.ent-scolaire.fr, vue practice d'exercizer) : papier crème, encre bleu nuit,
+ * indigo Open ENT, surligneur jaune, titres en Comfortaa.
+ *
+ * Chargé APRÈS le <style> de chaque page : à spécificité égale, ces règles l'emportent.
+ * Les pages gardent leurs noms de variables (--bg, --surface, --accent…) ; on n'en change
+ * que les valeurs, plus les quelques teintes sombres écrites en dur.
+ */
+:root {
+  --ink: #172033;
+  --paper: #faf8f4;
+  --tint: #f2efe8;
+  --line: #e6e1d7;
+  --primary: #2f45c5;
+  --primary-ink: #1d2c8f;
+  --primary-soft: #eceffd;
+  --mark: #ffd54a;
+  --heading: 'Comfortaa', system-ui, sans-serif;
+  --shadow: 0 1px 2px rgba(23, 32, 51, 0.05), 0 8px 24px -12px rgba(23, 32, 51, 0.18);
+  --shadow-hover: 0 2px 4px rgba(23, 32, 51, 0.06), 0 16px 36px -14px rgba(23, 32, 51, 0.28);
+
+  --bg: var(--paper);
+  --surface: #ffffff;
+  --surface2: var(--tint);
+  --border: var(--line);
+  --accent: var(--primary);
+  --accent2: #3d55dd;
+  --text: var(--ink);
+  --muted: #586179;
+  --green: #23875a;
+  --red: #c8372b;
+  --yellow: #a86a12;
+  --orange: #d9532c;
+  --rose: #c2417a;
+  --critical: #c81e4b;
+  --high: #d9532c;
+  --medium: #a86a12;
+  --low: #64748b;
+  --font: 'Roboto', system-ui, -apple-system, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, 'SF Mono', 'Fira Code', monospace;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+:focus-visible {
+  outline: 3px solid var(--mark);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+::selection { background: var(--mark); color: var(--ink); }
+
+h1, h2, h3, h4,
+.card-title, .tile-value, .tile .n, .delta .v {
+  font-family: var(--heading);
+  letter-spacing: -0.01em;
+}
+
+/* ── En-tête : bandeau papier avec halos, comme le bandeau du site d'exercices ── */
+header {
+  background:
+    radial-gradient(700px 320px at 92% -20%, #e6e9fd, transparent 65%),
+    radial-gradient(520px 260px at 0% 120%, #fff1cc, transparent 70%),
+    var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+header::before { display: none; }
+h1, h1.page-title {
+  color: var(--ink);
+  font-weight: 700;
+}
+/* Mot mis en avant : surligné au marqueur jaune au lieu du dégradé néon */
+h1 span, h1.page-title span {
+  background: linear-gradient(transparent 58%, var(--mark) 58%, var(--mark) 92%, transparent 92%);
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  -webkit-text-fill-color: currentColor;
+  color: var(--ink);
+  padding: 0 0.08em;
+}
+.subtitle { color: var(--muted); }
+
+/* Navigation des sous-pages : pastilles comme la nav du site d'exercices */
+.nav { gap: 0.35rem; }
+.nav a, .back {
+  padding: 0.4rem 0.75rem;
+  border-radius: 10px;
+  color: var(--ink);
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+.nav a:hover, .back:hover {
+  background: var(--tint);
+  text-decoration: none;
+}
+.back { margin-left: -0.75rem; margin-top: 0.75rem !important; color: var(--primary); }
+.back + .back { margin-left: 0; }
+
+/* Pastilles d'en-tête du tableau de bord */
+.header-meta { gap: 0.5rem; }
+.meta-chip {
+  background: #fff;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 0.35rem 0.8rem;
+}
+a.meta-chip { color: var(--ink); }
+a.meta-chip:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.meta-chip-cta,
+a.meta-chip-cta {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+a.meta-chip-cta:hover {
+  background: var(--primary-ink);
+  border-color: var(--primary-ink);
+  color: #fff;
+}
+.meta-chip-building { color: #1f7fb8; border-color: rgba(31, 127, 184, 0.35); background: #e3f1fb; }
+.build-dot { background: #1f7fb8; }
+.badge-building { background: #e3f1fb; color: #1f7fb8; border-color: rgba(31, 127, 184, 0.35); }
+.badge-queued { background: #fff3d6; color: var(--yellow); border-color: rgba(168, 106, 18, 0.3); }
+.card-building { border-color: rgba(31, 127, 184, 0.5); }
+
+/* Lien « Statut plateforme » injecté par le workflow uptime (styles en ligne) */
+[data-openent-uptime-link] { font-family: var(--font) !important; }
+[data-openent-uptime-link] a {
+  background: var(--ink) !important;
+  border-color: transparent !important;
+  border-radius: 12px !important;
+  box-shadow: var(--shadow) !important;
+  font-weight: 600 !important;
+}
+[data-openent-uptime-link] a:hover { background: var(--primary-ink) !important; }
+
+/* ── Titres de section : petites capitales colorées suivies d'un filet ── */
+.section-header h2,
+#arch-container h2,
+.section-divider span,
+.grp h3 {
+  font-family: var(--font);
+  font-weight: 700;
+  color: var(--primary);
+  letter-spacing: 0.06em;
+}
+.section-header-accent h2, .section-header-entcore h2 { color: var(--yellow); }
+.section-header-accent .section-line, .section-header-entcore .section-line { background: rgba(168, 106, 18, 0.25); }
+.section-header-connectors h2 { color: #7446c9; }
+.section-header-connectors .section-line { background: rgba(116, 70, 201, 0.25); }
+.section-count {
+  background: var(--primary-soft);
+  border-color: transparent;
+  color: var(--primary-ink);
+  font-weight: 600;
+}
+h2.section-title, #content h2 {
+  font-family: var(--heading);
+  font-size: 1.2rem;
+  color: var(--ink);
+  border-top-color: var(--line);
+}
+#content h2 code { font-family: var(--mono); font-size: 0.85em; color: var(--primary); }
+#content h3 { color: var(--yellow); }
+
+/* ── Cartes : blanches, arrondies, ombre douce, liseré coloré en tête ── */
+.card,
+.tile,
+.row,
+details.row,
+.chart-card,
+.chart-wrap,
+.libs-wrap,
+.delta,
+.steps li,
+.current-box {
+  background: #fff;
+  border-color: var(--line);
+  box-shadow: var(--shadow);
+}
+.card { border-radius: 16px; }
+.card::before {
+  height: 5px;
+  background: var(--primary);
+  opacity: 1;
+}
+.card:hover {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-3px);
+}
+.card-entcore::before { background: var(--yellow); }
+.card-entcore:hover { border-color: var(--yellow); }
+.card-connectors::before { background: #7446c9; }
+.card-connectors:hover { border-color: #7446c9; }
+.card:target {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--mark), var(--shadow-hover);
+}
+/* Cartes d'explication de la page Cycle de vie : pas de liseré */
+.cards .card::before { display: none; }
+.cards .card:hover { transform: none; border-color: var(--line); box-shadow: var(--shadow); }
+
+.card-title { color: var(--ink); font-weight: 700; }
+.card-group, .mod-path { color: var(--muted); }
+.version-item { background: var(--tint); }
+.version-tag { color: var(--primary); }
+.entcore-chip { background: #fff3d6; color: var(--yellow); border-color: rgba(168, 106, 18, 0.3); }
+.frontend-chip { background: var(--primary-soft); color: var(--primary-ink); border-color: rgba(47, 69, 197, 0.25); }
+.tech-badge-fe { background: #e3f1fb; color: #1f7fb8; border-color: rgba(31, 127, 184, 0.3); }
+.tech-badge-be { background: #e2f5ea; color: var(--green); border-color: rgba(35, 135, 90, 0.3); }
+.changelog { background: var(--tint); }
+.changelog h3 { color: var(--ink); }
+
+/* ── Boutons ── */
+.btn { border-radius: 10px; font-weight: 600; }
+.btn:hover { opacity: 1; }
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover { background: var(--primary-ink); }
+.btn-secondary { background: var(--primary-soft); color: var(--primary-ink); border-color: transparent; }
+.btn-secondary:hover { background: #dfe4fc; }
+.more { background: #fff; border-color: var(--line); color: var(--ink); border-radius: 10px; }
+.more:hover { border-color: var(--primary); color: var(--primary); }
+
+/* Puces de filtre, onglets, légendes */
+.chip,
+.legend button {
+  background: #fff;
+  border-color: var(--line);
+  color: var(--ink);
+  font-weight: 500;
+}
+.chip:hover { border-color: var(--primary); color: var(--primary); }
+.chip[aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+.tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--primary); }
+.toolbar input, .toolbar select {
+  background: #fff;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  padding: 0.55rem 0.8rem;
+}
+.toolbar input:focus, .toolbar select:focus { border-color: var(--primary); }
+
+/* ── Page Nouveautés ── */
+.updates {
+  background: #fff;
+  background-image: none;
+  border-color: var(--line);
+  box-shadow: var(--shadow);
+}
+.updates-icon { background: #fde8f1; color: var(--rose); }
+.item { background: var(--paper); border-color: var(--line); }
+.item:hover, .item:focus-visible { background: #fff; border-color: var(--primary); box-shadow: var(--shadow); }
+.item.latest .dot { box-shadow: 0 0 0 3px rgba(35, 135, 90, 0.18); }
+.badge { background: #e2f5ea; }
+
+/* ── Page Cycle de vie ── */
+.intro, .lead { color: var(--muted); }
+.row-ver, .ver { color: var(--ink); background: var(--tint); border-color: var(--line); }
+.row-note { color: var(--muted); }
+.row.expired .row-badge { background: #fde7e4; color: var(--red); }
+.row.urgent  .row-badge { background: #ffece4; color: var(--orange); }
+.row.watch   .row-badge { background: #fff3d6; color: var(--yellow); }
+.row.ok      .row-badge { background: #e2f5ea; color: var(--green); }
+.row.rolling .row-badge { background: var(--primary-soft); color: var(--primary-ink); }
+.steps li::before { background: var(--mark); border-color: transparent; color: var(--ink); }
+
+/* ── Page Librairies & CVE ── */
+details.row[open] { border-color: rgba(47, 69, 197, 0.45); }
+details.row:target { box-shadow: 0 0 0 3px var(--mark); }
+td { border-bottom-color: var(--line); }
+.lock { border-color: var(--line); }
+
+/* ── Changelog des patchs ── */
+#content code { background: var(--tint); border-color: var(--line); color: var(--ink); }
+#content pre { background: var(--ink); border-color: var(--ink); }
+#content pre code { color: #dfe4f5; background: none; border: none; }
+#content blockquote { border-left-color: var(--mark); background: #fffaf0; border-radius: 0 8px 8px 0; }
+
+/* ── Sélecteur de langue (i18n.js) ── */
+.lang-switch { background: #fff; border-color: var(--line); }
+
+/* ── Pied de page : encre, comme le site d'exercices ── */
+footer {
+  background: var(--ink);
+  border-top: none;
+  color: rgba(255, 255, 255, 0.75);
+  padding: 2rem;
+}
+footer a { color: #fff; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, 0.35); text-underline-offset: 2px; }
+footer a:hover { text-decoration-color: var(--mark); }
+footer strong { color: #fff; }
