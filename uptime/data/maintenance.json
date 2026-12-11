@@ -1,84 +1,6 @@
 {
-  "updatedAt": "2026-12-02T21:56:26.534Z",
+  "updatedAt": "2026-12-11T11:19:20.853Z",
   "windows": [
-    {
-      "id": "2026-09-09-1033-reboot",
-      "title": "Redémarrage pour maintenance",
-      "description": "Montée de version des modules.",
-      "reason": "",
-      "kind": "reboot",
-      "impact": "full",
-      "components": [],
-      "startsAt": "2026-09-09T10:33:27.413Z",
-      "endsAt": "2026-09-09T10:34:12.011Z",
-      "status": "completed",
-      "createdAt": "2026-09-09T10:33:27.413Z"
-    },
-    {
-      "id": "2026-09-09-1100-reboot",
-      "title": "Redémarrage pour maintenance",
-      "description": "Montée de version des modules.",
-      "reason": "",
-      "kind": "reboot",
-      "impact": "full",
-      "components": [],
-      "startsAt": "2026-09-09T11:00:27.718Z",
-      "endsAt": "2026-09-09T11:02:29.402Z",
-      "status": "completed",
-      "createdAt": "2026-09-09T11:00:27.718Z"
-    },
-    {
-      "id": "2026-09-09-1757-reboot",
-      "title": "Redémarrage pour maintenance",
-      "description": "Mise à jour des outils video.",
-      "reason": "",
-      "kind": "reboot",
-      "impact": "full",
-      "components": [],
-      "startsAt": "2026-09-09T17:57:36.951Z",
-      "endsAt": "2026-09-09T17:58:28.703Z",
-      "status": "completed",
-      "createdAt": "2026-09-09T17:57:36.952Z"
-    },
-    {
-      "id": "2026-09-11-1459-reboot",
-      "title": "Redémarrage pour maintenance",
-      "description": "Gestion du thème dynamiquement.",
-      "reason": "",
-      "kind": "reboot",
-      "impact": "full",
-      "components": [],
-      "startsAt": "2026-09-11T14:59:41.215Z",
-      "endsAt": "2026-09-11T15:02:41.215Z",
-      "status": "scheduled",
-      "createdAt": "2026-09-11T14:59:41.215Z"
-    },
-    {
-      "id": "2026-09-11-1623-reboot",
-      "title": "Redémarrage pour maintenance",
-      "description": "Gestion du thème dynamiquement.",
-      "reason": "",
-      "kind": "reboot",
-      "impact": "full",
-      "components": [],
-      "startsAt": "2026-09-11T16:23:51.477Z",
-      "endsAt": "2026-09-11T16:26:51.477Z",
-      "status": "scheduled",
-      "createdAt": "2026-09-11T16:23:51.477Z"
-    },
-    {
-      "id": "2026-09-11-2037-reboot",
-      "title": "Ouverture de l'ENT Occitanie",
-      "description": "Ajout du nouvel ENT mon-ent-occitanie.ent-scolaire.fr et de son thème.",
-      "reason": "",
-      "kind": "reboot",
-      "impact": "full",
-      "components": [],
-      "startsAt": "2026-09-11T20:37:15.484Z",
-      "endsAt": "2026-09-11T20:39:04.968Z",
-      "status": "completed",
-      "createdAt": "2026-09-11T20:37:15.486Z"
-    },
     {
       "id": "2026-10-21-1452-other",
       "title": "Intervention technique en cours",
@@ -390,6 +312,19 @@
       "endsAt": "2026-12-02T21:56:26.534Z",
       "status": "completed",
       "createdAt": "2026-12-02T21:53:55.789Z"
+    },
+    {
+      "id": "2026-12-11-1119-deploy",
+      "title": "Mise à jour de la configuration",
+      "description": "Redémarrage de l'ENT pour une mise à jour. Aucune donnée n'est affectée.",
+      "reason": "",
+      "kind": "deploy",
+      "impact": "full",
+      "components": [],
+      "startsAt": "2026-12-11T11:19:20.853Z",
+      "endsAt": "2026-12-11T11:34:20.853Z",
+      "status": "scheduled",
+      "createdAt": "2026-12-11T11:19:20.853Z"
     }
   ]
 }

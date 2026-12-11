@@ -2377,8 +2377,7 @@
     "isUp": false,
     "httpStatus": 503,
     "responseTimeMs": 1530,
-    "error": null,
-    "maintenance": "2026-09-09-1100-reboot"
+    "error": null
   },
   {
     "timestamp": "2026-09-09T11:02:55.240Z",
@@ -2399,8 +2398,7 @@
     "isUp": false,
     "httpStatus": 503,
     "responseTimeMs": 1333,
-    "error": null,
-    "maintenance": "2026-09-09-1757-reboot"
+    "error": null
   },
   {
     "timestamp": "2026-09-09T17:58:50.447Z",
@@ -2512,16 +2510,14 @@
     "isUp": true,
     "httpStatus": 200,
     "responseTimeMs": 1506,
-    "error": null,
-    "maintenance": "2026-09-11-1459-reboot"
+    "error": null
   },
   {
     "timestamp": "2026-09-11T16:24:12.424Z",
     "isUp": false,
     "httpStatus": 503,
     "responseTimeMs": 974,
-    "error": null,
-    "maintenance": "2026-09-11-1623-reboot"
+    "error": null
   },
   {
     "timestamp": "2026-09-11T17:24:59.587Z",
@@ -2542,8 +2538,7 @@
     "isUp": false,
     "httpStatus": 503,
     "responseTimeMs": 1205,
-    "error": null,
-    "maintenance": "2026-09-11-2037-reboot"
+    "error": null
   },
   {
     "timestamp": "2026-09-11T20:39:49.442Z",
@@ -5024,5 +5019,13 @@
     "httpStatus": 200,
     "responseTimeMs": 1483,
     "error": null
+  },
+  {
+    "timestamp": "2026-12-11T11:19:41.332Z",
+    "isUp": true,
+    "httpStatus": 200,
+    "responseTimeMs": 771,
+    "error": null,
+    "maintenance": "2026-12-11-1119-deploy"
   }
 ]
