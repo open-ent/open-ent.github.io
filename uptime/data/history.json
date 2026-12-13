@@ -5085,5 +5085,12 @@
     "httpStatus": 200,
     "responseTimeMs": 889,
     "error": null
+  },
+  {
+    "timestamp": "2026-12-13T10:13:10.907Z",
+    "isUp": true,
+    "httpStatus": 200,
+    "responseTimeMs": 905,
+    "error": null
   }
 ]
