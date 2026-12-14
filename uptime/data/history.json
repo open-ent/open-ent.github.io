@@ -5114,5 +5114,12 @@
     "responseTimeMs": 611,
     "error": null,
     "maintenance": "2026-12-14-2246-deploy"
+  },
+  {
+    "timestamp": "2026-12-14T22:49:30.403Z",
+    "isUp": true,
+    "httpStatus": 200,
+    "responseTimeMs": 881,
+    "error": null
   }
 ]
