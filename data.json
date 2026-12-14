@@ -1654,10 +1654,10 @@
       "repo_url": "https://github.com/open-ent/video",
       "releases": [
         {
-          "tag": "0.10.0",
-          "published_at": "2026-12-08",
-          "body": "## What's Changed\n* Mode propositions d'orthographe, protection des originaux et copies by @JMLPassTech in https://github.com/open-ent/video/pull/15\n\n## New Contributors\n* @JMLPassTech made their first contribution in https://github.com/open-ent/video/pull/15\n\n**Full Changelog**: https://github.com/open-ent/video/compare/0.9.1...0.10.0",
-          "jar_url": "https://github.com/open-ent/video/releases/download/0.10.0/fr.tech.openent.video.0.10.0-fat.jar",
+          "tag": "0.12.0",
+          "published_at": "2026-12-13",
+          "body": "**Full Changelog**: https://github.com/open-ent/video/compare/0.11.0...0.12.0",
+          "jar_url": "https://github.com/open-ent/video/releases/download/0.12.0/fr.tech.openent.video.0.12.0-fat.jar",
           "entcore_version": "6.16.14-patched",
           "entcore_libs_version": "6.16.14-patched",
           "openent_frontend": {
@@ -1671,6 +1671,18 @@
           }
         },
         {
+          "tag": "0.11.0",
+          "published_at": "2026-12-13",
+          "body": "**Full Changelog**: https://github.com/open-ent/video/compare/0.10.0...0.11.0",
+          "jar_url": "https://github.com/open-ent/video/releases/download/0.11.0/fr.tech.openent.video.0.11.0-fat.jar"
+        },
+        {
+          "tag": "0.10.0",
+          "published_at": "2026-12-08",
+          "body": "## What's Changed\n* Mode propositions d'orthographe, protection des originaux et copies by @JMLPassTech in https://github.com/open-ent/video/pull/15\n\n## New Contributors\n* @JMLPassTech made their first contribution in https://github.com/open-ent/video/pull/15\n\n**Full Changelog**: https://github.com/open-ent/video/compare/0.9.1...0.10.0",
+          "jar_url": "https://github.com/open-ent/video/releases/download/0.10.0/fr.tech.openent.video.0.10.0-fat.jar"
+        },
+        {
           "tag": "0.9.1",
           "published_at": "2026-11-27",
           "body": "Changements depuis 0.9.0-dev :\n\n\nPublié sur rct-nexus (`maven-releases`).\n\n\n**Full Changelog**: https://github.com/open-ent/video/compare/0.9.0...0.9.1",
@@ -1681,18 +1693,6 @@
           "published_at": "2026-11-27",
           "body": "**Full Changelog**: https://github.com/open-ent/video/compare/0.9.0...0.9.0-dev",
           "jar_url": "https://github.com/open-ent/video/releases/download/0.9.0-dev/fr.tech.openent.video.0.9.0-fat.jar"
-        },
-        {
-          "tag": "0.9.0",
-          "published_at": "2026-11-04",
-          "body": "Changements depuis 0.8.0 :\n\n- build: chaîne de compilation Node 26 LTS, JDK 25 LTS\n- chore(lock): ré-épingler le socle 2.5.30-patched republié\n- chore(frontend): ré-épingler les @open-ent/* republiés dans le lockfile\n\nPublié sur rct-nexus (`maven-releases`).\n\n\n## What's Changed\n* Bibliothèques du socle en 6.16.14-patched by @passtech in https://github.com/open-ent/video/pull/13\n* Plus de dépôt Maven d'Edifice by @passtech in https://github.com/open-ent/video/pull/14\n\n\n**Full Changelog**: https://github.com/open-ent/video/compare/0.8.0...0.9.0",
-          "jar_url": "https://github.com/open-ent/video/releases/download/0.9.0/fr.tech.openent.video.0.9.0-fat.jar"
-        },
-        {
-          "tag": "0.8.0",
-          "published_at": "2026-10-29",
-          "body": "Portage ArcadeDB : les requêtes Cypher sortent du dialecte 2.3 et sont comprises\npar Neo4j comme par ArcadeDB.\n\nPublié sur rct-nexus (`maven-releases`). Release créée à la main : la CI qui s'en\ncharge habituellement est suspendue, le quota GitHub Actions de l'organisation\nétant épuisé.\n\n\n**Full Changelog**: https://github.com/open-ent/video/compare/0.6.1...0.8.0",
-          "jar_url": "https://github.com/open-ent/video/releases/download/0.8.0/fr.tech.openent.video.0.8.0-fat.jar"
         }
       ]
     },
@@ -2162,6 +2162,6 @@
       "releases": []
     }
   ],
-  "generated_at": "13/12/2026 à 17:23 UTC",
-  "generated_at_iso": "2026-12-13T17:23:06Z"
+  "generated_at": "14/12/2026 à 18:57 UTC",
+  "generated_at_iso": "2026-12-14T18:57:54Z"
 }
