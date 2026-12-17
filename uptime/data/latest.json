@@ -1,20 +1,21 @@
 {
-  "generatedAt": "2026-12-17T03:27:57.467Z",
+  "generatedAt": "2026-12-17T06:03:03.812Z",
   "target": "https://www.ent-scolaire.fr/",
   "scheduleMinutes": 5,
   "checkTimeoutMs": 12000,
   "current": {
-    "timestamp": "2026-12-17T03:27:57.460Z",
+    "timestamp": "2026-12-17T06:03:03.780Z",
     "isUp": true,
     "httpStatus": 200,
-    "responseTimeMs": 612,
-    "error": null
+    "responseTimeMs": 484,
+    "error": null,
+    "maintenance": "2026-12-17-0602-deploy"
   },
   "totals": {
-    "checks": 735,
-    "up": 717,
+    "checks": 736,
+    "up": 718,
     "down": 6,
-    "maintenance": 28
+    "maintenance": 29
   },
   "availability": {
     "all": 99.151,
@@ -23,7 +24,7 @@
     "last30d": 100
   },
   "latencyMs": {
-    "latest": 612,
+    "latest": 484,
     "avg": 822,
     "p95": 1490,
     "p99": 1648
@@ -89,7 +90,19 @@
     }
   ],
   "maintenance": {
-    "active": null,
+    "active": {
+      "id": "2026-12-17-0602-deploy",
+      "title": "Mise à jour de la plateforme",
+      "description": "Redémarrage de l'ENT pour une mise à jour. Aucune donnée n'est affectée.",
+      "reason": "",
+      "kind": "deploy",
+      "impact": "full",
+      "components": [],
+      "startsAt": "2026-12-17T06:02:45.584Z",
+      "endsAt": "2026-12-17T06:22:45.584Z",
+      "status": "scheduled",
+      "createdAt": "2026-12-17T06:02:45.584Z"
+    },
     "upcoming": [],
     "recent": [
       {
