@@ -1,31 +1,30 @@
 {
-  "generatedAt": "2026-12-17T06:03:03.812Z",
+  "generatedAt": "2026-12-17T06:05:39.131Z",
   "target": "https://www.ent-scolaire.fr/",
   "scheduleMinutes": 5,
   "checkTimeoutMs": 12000,
   "current": {
-    "timestamp": "2026-12-17T06:03:03.780Z",
+    "timestamp": "2026-12-17T06:05:39.121Z",
     "isUp": true,
     "httpStatus": 200,
-    "responseTimeMs": 484,
-    "error": null,
-    "maintenance": "2026-12-17-0602-deploy"
+    "responseTimeMs": 474,
+    "error": null
   },
   "totals": {
-    "checks": 736,
-    "up": 718,
+    "checks": 737,
+    "up": 719,
     "down": 6,
     "maintenance": 29
   },
   "availability": {
-    "all": 99.151,
+    "all": 99.153,
     "last24h": 100,
     "last7d": 100,
     "last30d": 100
   },
   "latencyMs": {
-    "latest": 484,
-    "avg": 822,
+    "latest": 474,
+    "avg": 821,
     "p95": 1490,
     "p99": 1648
   },
@@ -90,21 +89,22 @@
     }
   ],
   "maintenance": {
-    "active": {
-      "id": "2026-12-17-0602-deploy",
-      "title": "Mise à jour de la plateforme",
-      "description": "Redémarrage de l'ENT pour une mise à jour. Aucune donnée n'est affectée.",
-      "reason": "",
-      "kind": "deploy",
-      "impact": "full",
-      "components": [],
-      "startsAt": "2026-12-17T06:02:45.584Z",
-      "endsAt": "2026-12-17T06:22:45.584Z",
-      "status": "scheduled",
-      "createdAt": "2026-12-17T06:02:45.584Z"
-    },
+    "active": null,
     "upcoming": [],
     "recent": [
+      {
+        "id": "2026-12-17-0602-deploy",
+        "title": "Mise à jour de la plateforme",
+        "description": "Redémarrage de l'ENT pour une mise à jour. Aucune donnée n'est affectée.",
+        "reason": "",
+        "kind": "deploy",
+        "impact": "full",
+        "components": [],
+        "startsAt": "2026-12-17T06:02:45.584Z",
+        "endsAt": "2026-12-17T06:05:19.099Z",
+        "status": "completed",
+        "createdAt": "2026-12-17T06:02:45.584Z"
+      },
       {
         "id": "2026-12-16-0349-deploy",
         "title": "Montée de version",
@@ -156,19 +156,6 @@
         "endsAt": "2026-12-11T20:16:04.064Z",
         "status": "completed",
         "createdAt": "2026-12-11T20:13:18.620Z"
-      },
-      {
-        "id": "2026-12-11-1119-deploy",
-        "title": "Mise à jour de la configuration",
-        "description": "Redémarrage de l'ENT pour une mise à jour. Aucune donnée n'est affectée.",
-        "reason": "",
-        "kind": "deploy",
-        "impact": "full",
-        "components": [],
-        "startsAt": "2026-12-11T11:19:20.853Z",
-        "endsAt": "2026-12-11T11:22:14.373Z",
-        "status": "completed",
-        "createdAt": "2026-12-11T11:19:20.853Z"
       }
     ]
   }

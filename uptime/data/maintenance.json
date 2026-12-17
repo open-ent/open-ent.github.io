@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:02:45.585Z",
+  "updatedAt": "2026-12-17T06:05:19.099Z",
   "windows": [
     {
       "id": "2026-10-21-1452-other",
@@ -387,8 +387,8 @@
       "impact": "full",
       "components": [],
       "startsAt": "2026-12-17T06:02:45.584Z",
-      "endsAt": "2026-12-17T06:22:45.584Z",
-      "status": "scheduled",
+      "endsAt": "2026-12-17T06:05:19.099Z",
+      "status": "completed",
       "createdAt": "2026-12-17T06:02:45.584Z"
     }
   ]
