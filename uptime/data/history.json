@@ -5313,5 +5313,12 @@
     "httpStatus": 200,
     "responseTimeMs": 773,
     "error": null
+  },
+  {
+    "timestamp": "2026-12-20T11:10:59.946Z",
+    "isUp": true,
+    "httpStatus": 200,
+    "responseTimeMs": 566,
+    "error": null
   }
 ]
