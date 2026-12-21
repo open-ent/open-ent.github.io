@@ -5370,5 +5370,12 @@
     "httpStatus": 200,
     "responseTimeMs": 648,
     "error": null
+  },
+  {
+    "timestamp": "2026-12-21T18:14:50.800Z",
+    "isUp": true,
+    "httpStatus": 200,
+    "responseTimeMs": 849,
+    "error": null
   }
 ]
