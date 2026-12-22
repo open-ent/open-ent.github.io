@@ -1648,7 +1648,7 @@
       "name": "video",
       "group_id": "fr.tech.openent",
       "section": "apps",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/video/actions",
       "releases_url": "https://github.com/open-ent/video/releases",
       "repo_url": "https://github.com/open-ent/video",
@@ -2162,6 +2162,6 @@
       "releases": []
     }
   ],
-  "generated_at": "21/12/2026 à 10:22 UTC",
-  "generated_at_iso": "2026-12-21T10:22:45Z"
+  "generated_at": "22/12/2026 à 10:00 UTC",
+  "generated_at_iso": "2026-12-22T10:00:46Z"
 }
