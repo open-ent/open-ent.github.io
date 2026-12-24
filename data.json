@@ -779,7 +779,7 @@
       "name": "exercizer",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/exercizer/actions",
       "releases_url": "https://github.com/open-ent/exercizer/releases",
       "repo_url": "https://github.com/open-ent/exercizer",
@@ -1648,7 +1648,7 @@
       "name": "video",
       "group_id": "fr.tech.openent",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/video/actions",
       "releases_url": "https://github.com/open-ent/video/releases",
       "repo_url": "https://github.com/open-ent/video",
@@ -2162,6 +2162,6 @@
       "releases": []
     }
   ],
-  "generated_at": "23/12/2026 à 09:47 UTC",
-  "generated_at_iso": "2026-12-23T09:47:52Z"
+  "generated_at": "24/12/2026 à 10:04 UTC",
+  "generated_at_iso": "2026-12-24T10:04:25Z"
 }
