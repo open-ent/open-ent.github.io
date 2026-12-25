@@ -779,7 +779,7 @@
       "name": "exercizer",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/exercizer/actions",
       "releases_url": "https://github.com/open-ent/exercizer/releases",
       "repo_url": "https://github.com/open-ent/exercizer",
@@ -2162,6 +2162,6 @@
       "releases": []
     }
   ],
-  "generated_at": "24/12/2026 à 10:04 UTC",
-  "generated_at_iso": "2026-12-24T10:04:25Z"
+  "generated_at": "25/12/2026 à 10:11 UTC",
+  "generated_at_iso": "2026-12-25T10:11:01Z"
 }
