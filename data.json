@@ -4,20 +4,20 @@
       "name": "auth",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
           "tag": "6.16.14-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         },
         {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -27,20 +27,20 @@
       "name": "directory",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
           "tag": "6.16.14-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         },
         {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -50,20 +50,20 @@
       "name": "workspace",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
           "tag": "6.16.14-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         },
         {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -73,20 +73,20 @@
       "name": "conversation",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
           "tag": "6.16.14-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         },
         {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -96,20 +96,20 @@
       "name": "timeline",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
           "tag": "6.16.14-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         },
         {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -119,20 +119,20 @@
       "name": "portal",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
           "tag": "6.16.14-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         },
         {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -142,20 +142,20 @@
       "name": "communication",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
           "tag": "6.16.14-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         },
         {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -165,20 +165,20 @@
       "name": "feeder",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
           "tag": "6.16.14-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         },
         {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -188,20 +188,20 @@
       "name": "admin",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
           "tag": "6.16.14-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         },
         {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -211,20 +211,20 @@
       "name": "app-registry",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
           "tag": "6.16.14-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         },
         {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -234,20 +234,20 @@
       "name": "infra",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
           "tag": "6.16.14-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         },
         {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -257,20 +257,20 @@
       "name": "archive",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
           "tag": "6.16.14-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         },
         {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -280,20 +280,20 @@
       "name": "audience",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
           "tag": "6.16.14-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         },
         {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -303,20 +303,20 @@
       "name": "cas",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
           "tag": "6.16.14-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         },
         {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-22",
+          "published_at": "2026-12-28",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -613,7 +613,7 @@
       "name": "chat-nats",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "",
+      "ci_status": "cancelled",
       "ci_url": "https://github.com/open-ent/chat-nats/actions",
       "releases_url": "https://github.com/open-ent/chat-nats/releases",
       "repo_url": "https://github.com/open-ent/chat-nats",
@@ -1510,7 +1510,7 @@
       "name": "workflowhub",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "",
+      "ci_status": "cancelled",
       "ci_url": "https://github.com/open-ent/workflowhub/actions",
       "releases_url": "https://github.com/open-ent/workflowhub/releases",
       "repo_url": "https://github.com/open-ent/workflowhub",
@@ -1648,7 +1648,7 @@
       "name": "video",
       "group_id": "fr.tech.openent",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "",
       "ci_url": "https://github.com/open-ent/video/actions",
       "releases_url": "https://github.com/open-ent/video/releases",
       "repo_url": "https://github.com/open-ent/video",
@@ -1796,7 +1796,7 @@
       "name": "presences",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/presences/actions",
       "releases_url": "https://github.com/open-ent/presences/releases",
       "repo_url": "https://github.com/open-ent/presences",
@@ -2162,6 +2162,6 @@
       "releases": []
     }
   ],
-  "generated_at": "27/12/2026 à 10:01 UTC",
-  "generated_at_iso": "2026-12-27T10:01:54Z"
+  "generated_at": "28/12/2026 à 11:08 UTC",
+  "generated_at_iso": "2026-12-28T11:08:31Z"
 }
