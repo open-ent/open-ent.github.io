@@ -1796,7 +1796,7 @@
       "name": "presences",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "failure",
+      "ci_status": "",
       "ci_url": "https://github.com/open-ent/presences/actions",
       "releases_url": "https://github.com/open-ent/presences/releases",
       "repo_url": "https://github.com/open-ent/presences",
@@ -2162,6 +2162,6 @@
       "releases": []
     }
   ],
-  "generated_at": "28/12/2026 à 11:08 UTC",
-  "generated_at_iso": "2026-12-28T11:08:31Z"
+  "generated_at": "29/12/2026 à 10:43 UTC",
+  "generated_at_iso": "2026-12-29T10:43:43Z"
 }
