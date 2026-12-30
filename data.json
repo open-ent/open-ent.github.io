@@ -4,20 +4,14 @@
       "name": "auth",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
-          "tag": "6.16.14-patched",
-          "published_at": "2026-12-28",
-          "body": "",
-          "jar_url": "https://github.com/open-ent/entcore-v2/packages"
-        },
-        {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-28",
+          "published_at": "2026-10-26",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -27,20 +21,14 @@
       "name": "directory",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
-          "tag": "6.16.14-patched",
-          "published_at": "2026-12-28",
-          "body": "",
-          "jar_url": "https://github.com/open-ent/entcore-v2/packages"
-        },
-        {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-28",
+          "published_at": "2026-10-26",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -50,20 +38,14 @@
       "name": "workspace",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
-          "tag": "6.16.14-patched",
-          "published_at": "2026-12-28",
-          "body": "",
-          "jar_url": "https://github.com/open-ent/entcore-v2/packages"
-        },
-        {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-28",
+          "published_at": "2026-10-26",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -73,20 +55,14 @@
       "name": "conversation",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
-          "tag": "6.16.14-patched",
-          "published_at": "2026-12-28",
-          "body": "",
-          "jar_url": "https://github.com/open-ent/entcore-v2/packages"
-        },
-        {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-28",
+          "published_at": "2026-10-26",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -96,20 +72,14 @@
       "name": "timeline",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
-          "tag": "6.16.14-patched",
-          "published_at": "2026-12-28",
-          "body": "",
-          "jar_url": "https://github.com/open-ent/entcore-v2/packages"
-        },
-        {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-28",
+          "published_at": "2026-10-26",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -119,20 +89,14 @@
       "name": "portal",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
-          "tag": "6.16.14-patched",
-          "published_at": "2026-12-28",
-          "body": "",
-          "jar_url": "https://github.com/open-ent/entcore-v2/packages"
-        },
-        {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-28",
+          "published_at": "2026-10-26",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -142,20 +106,14 @@
       "name": "communication",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
-          "tag": "6.16.14-patched",
-          "published_at": "2026-12-28",
-          "body": "",
-          "jar_url": "https://github.com/open-ent/entcore-v2/packages"
-        },
-        {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-28",
+          "published_at": "2026-10-26",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -165,20 +123,14 @@
       "name": "feeder",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
-          "tag": "6.16.14-patched",
-          "published_at": "2026-12-28",
-          "body": "",
-          "jar_url": "https://github.com/open-ent/entcore-v2/packages"
-        },
-        {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-28",
+          "published_at": "2026-10-26",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -188,20 +140,14 @@
       "name": "admin",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
-          "tag": "6.16.14-patched",
-          "published_at": "2026-12-28",
-          "body": "",
-          "jar_url": "https://github.com/open-ent/entcore-v2/packages"
-        },
-        {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-28",
+          "published_at": "2026-10-26",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -211,20 +157,14 @@
       "name": "app-registry",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
-          "tag": "6.16.14-patched",
-          "published_at": "2026-12-28",
-          "body": "",
-          "jar_url": "https://github.com/open-ent/entcore-v2/packages"
-        },
-        {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-28",
+          "published_at": "2026-10-26",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -234,20 +174,14 @@
       "name": "infra",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
-          "tag": "6.16.14-patched",
-          "published_at": "2026-12-28",
-          "body": "",
-          "jar_url": "https://github.com/open-ent/entcore-v2/packages"
-        },
-        {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-28",
+          "published_at": "2026-10-26",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -257,20 +191,14 @@
       "name": "archive",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
-          "tag": "6.16.14-patched",
-          "published_at": "2026-12-28",
-          "body": "",
-          "jar_url": "https://github.com/open-ent/entcore-v2/packages"
-        },
-        {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-28",
+          "published_at": "2026-10-26",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -280,20 +208,14 @@
       "name": "audience",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
-          "tag": "6.16.14-patched",
-          "published_at": "2026-12-28",
-          "body": "",
-          "jar_url": "https://github.com/open-ent/entcore-v2/packages"
-        },
-        {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-28",
+          "published_at": "2026-10-26",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -303,20 +225,14 @@
       "name": "cas",
       "group_id": "org.entcore",
       "section": "entcore",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/entcore-v2/actions",
       "releases_url": "https://github.com/open-ent/entcore-v2/packages",
       "repo_url": "https://github.com/open-ent/entcore-v2",
       "releases": [
         {
-          "tag": "6.16.14-patched",
-          "published_at": "2026-12-28",
-          "body": "",
-          "jar_url": "https://github.com/open-ent/entcore-v2/packages"
-        },
-        {
           "tag": "6.14.9-patched",
-          "published_at": "2026-12-28",
+          "published_at": "2026-10-26",
           "body": "",
           "jar_url": "https://github.com/open-ent/entcore-v2/packages"
         }
@@ -493,7 +409,7 @@
       "name": "blog",
       "group_id": "org.entcore",
       "section": "apps",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/blog/actions",
       "releases_url": "https://github.com/open-ent/blog/releases",
       "repo_url": "https://github.com/open-ent/blog",
@@ -533,7 +449,7 @@
       "name": "diary",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/cahier-de-textes/actions",
       "releases_url": "https://github.com/open-ent/cahier-de-textes/releases",
       "repo_url": "https://github.com/open-ent/cahier-de-textes",
@@ -579,7 +495,7 @@
       "name": "calendar",
       "group_id": "net.atos",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/calendar/actions",
       "releases_url": "https://github.com/open-ent/calendar/releases",
       "repo_url": "https://github.com/open-ent/calendar",
@@ -613,7 +529,7 @@
       "name": "chat-nats",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "cancelled",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/chat-nats/actions",
       "releases_url": "https://github.com/open-ent/chat-nats/releases",
       "repo_url": "https://github.com/open-ent/chat-nats",
@@ -705,7 +621,7 @@
       "name": "collaborativewall",
       "group_id": "net.atos",
       "section": "apps",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/collaborative-wall/actions",
       "releases_url": "https://github.com/open-ent/collaborative-wall/releases",
       "repo_url": "https://github.com/open-ent/collaborative-wall",
@@ -745,7 +661,7 @@
       "name": "competences",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "",
       "ci_url": "https://github.com/open-ent/competences/actions",
       "releases_url": "https://github.com/open-ent/competences/releases",
       "repo_url": "https://github.com/open-ent/competences",
@@ -813,7 +729,7 @@
       "name": "explorer",
       "group_id": "com.opendigitaleducation",
       "section": "apps",
-      "ci_status": "cancelled",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/explorer/actions",
       "releases_url": "https://github.com/open-ent/explorer/releases",
       "repo_url": "https://github.com/open-ent/explorer",
@@ -853,7 +769,7 @@
       "name": "form",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/form/actions",
       "releases_url": "https://github.com/open-ent/form/releases",
       "repo_url": "https://github.com/open-ent/form",
@@ -927,7 +843,7 @@
       "name": "magneto",
       "group_id": "fr.cgi",
       "section": "apps",
-      "ci_status": "failure",
+      "ci_status": "success",
       "ci_url": "https://github.com/open-ent/magneto/actions",
       "releases_url": "https://github.com/open-ent/magneto/releases",
       "repo_url": "https://github.com/open-ent/magneto",
@@ -961,7 +877,7 @@
       "name": "mindmap",
       "group_id": "net.atos",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/mindmap/actions",
       "releases_url": "https://github.com/open-ent/mindmap/releases",
       "repo_url": "https://github.com/open-ent/mindmap",
@@ -995,7 +911,7 @@
       "name": "pages",
       "group_id": "fr.wseduc",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/pages/actions",
       "releases_url": "https://github.com/open-ent/pages/releases",
       "repo_url": "https://github.com/open-ent/pages",
@@ -1378,7 +1294,7 @@
       "name": "timelinegenerator",
       "group_id": "net.atos",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/timeline-generator/actions",
       "releases_url": "https://github.com/open-ent/timeline-generator/releases",
       "repo_url": "https://github.com/open-ent/timeline-generator",
@@ -1510,7 +1426,7 @@
       "name": "workflowhub",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "cancelled",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/workflowhub/actions",
       "releases_url": "https://github.com/open-ent/workflowhub/releases",
       "repo_url": "https://github.com/open-ent/workflowhub",
@@ -1648,7 +1564,7 @@
       "name": "video",
       "group_id": "fr.tech.openent",
       "section": "apps",
-      "ci_status": "",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/video/actions",
       "releases_url": "https://github.com/open-ent/video/releases",
       "repo_url": "https://github.com/open-ent/video",
@@ -1700,7 +1616,7 @@
       "name": "mediacentre",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/ressource-aggregator/actions",
       "releases_url": "https://github.com/open-ent/ressource-aggregator/releases",
       "repo_url": "https://github.com/open-ent/ressource-aggregator",
@@ -1734,7 +1650,7 @@
       "name": "viescolaire",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/vie-scolaire/actions",
       "releases_url": "https://github.com/open-ent/vie-scolaire/releases",
       "repo_url": "https://github.com/open-ent/vie-scolaire",
@@ -1762,7 +1678,7 @@
       "name": "edt",
       "group_id": "fr.cgi",
       "section": "apps",
-      "ci_status": "success",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/edt/actions",
       "releases_url": "https://github.com/open-ent/edt/releases",
       "repo_url": "https://github.com/open-ent/edt",
@@ -1796,7 +1712,7 @@
       "name": "presences",
       "group_id": "fr.openent",
       "section": "apps",
-      "ci_status": "",
+      "ci_status": "failure",
       "ci_url": "https://github.com/open-ent/presences/actions",
       "releases_url": "https://github.com/open-ent/presences/releases",
       "repo_url": "https://github.com/open-ent/presences",
@@ -2051,7 +1967,7 @@
           "body": "## What's Changed\n* chore(deps): update dependency vite to v6 [security] by @passtech in https://github.com/open-ent/lool-connector/pull/2\n\n## New Contributors\n* @passtech made their first contribution in https://github.com/open-ent/lool-connector/pull/2\n\n**Full Changelog**: https://github.com/open-ent/lool-connector/commits/2.2.7-patched",
           "jar_url": "https://github.com/open-ent/lool-connector/releases/download/2.2.7-patched/fr.openent.lool.2.2.7-patched-fat.jar",
           "entcore_version": "6.16.14-patched",
-          "entcore_libs_version": "6.16.8-patched",
+          "entcore_libs_version": "6.16.14-patched",
           "openent_frontend": {
             "react": "2.5.30-patched",
             "bootstrap": "2.5.30-patched",
@@ -2085,7 +2001,7 @@
           "body": "**Full Changelog**: https://github.com/open-ent/moodle-connector/compare/2.2.4...2.3.4-patched",
           "jar_url": "https://github.com/open-ent/moodle-connector/releases/download/2.3.4-patched/fr.openent.moodle-connector.2.3.4-patched-fat.jar",
           "entcore_version": "6.16.14-patched",
-          "entcore_libs_version": "6.16.8-patched"
+          "entcore_libs_version": "6.16.14-patched"
         },
         {
           "tag": "2.2.4-patched",
@@ -2113,10 +2029,10 @@
         {
           "tag": "2.4.3-patched",
           "published_at": "2026-10-07",
-          "body": "**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/commits/2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/commits/2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/commits/2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/commits/2.4.3-patched",
+          "body": "**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/compare/2.4.2-patched...2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/commits/2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/commits/2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/commits/2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/commits/2.4.3-patched\n\n**Full Changelog**: https://github.com/open-ent/nextcloud/commits/2.4.3-patched",
           "jar_url": "https://github.com/open-ent/nextcloud/releases/download/2.4.3-patched/fr.openent.nextcloud.2.4.3-patched-fat.jar",
           "entcore_version": "6.16.14-patched",
-          "entcore_libs_version": "6.16.8-patched"
+          "entcore_libs_version": "6.16.14-patched"
         },
         {
           "tag": "2.4.2-patched",
@@ -2141,7 +2057,7 @@
           "body": "**Full Changelog**: https://github.com/open-ent/pmb-connector/commits/2.2.3-patched",
           "jar_url": "https://github.com/open-ent/pmb-connector/releases/download/2.2.3-patched/fr.openent.pmb-connector.2.2.3-patched-fat.jar",
           "entcore_version": "6.16.14-patched",
-          "entcore_libs_version": "6.16.8-patched"
+          "entcore_libs_version": "6.16.14-patched"
         },
         {
           "tag": "2.2.2-patched",
@@ -2162,6 +2078,6 @@
       "releases": []
     }
   ],
-  "generated_at": "29/12/2026 à 10:43 UTC",
-  "generated_at_iso": "2026-12-29T10:43:43Z"
+  "generated_at": "30/12/2026 à 10:31 UTC",
+  "generated_at_iso": "2026-12-30T10:31:12Z"
 }
