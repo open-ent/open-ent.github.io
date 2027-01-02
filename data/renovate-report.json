@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:32:52Z",
+  "generated_at": "2027-01-02T13:04:14Z",
   "repositories": {
     "open-ent/actualites": {
       "problems": [],
@@ -572,7 +572,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -696,7 +696,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -770,7 +770,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -991,7 +991,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "16.0.2",
+              "version": "16.0.3",
               "type": "major"
             }
           ]
@@ -1111,7 +1111,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -1227,11 +1227,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -1241,11 +1241,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -1264,7 +1264,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         }
@@ -1665,7 +1665,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -1926,7 +1926,7 @@
               "type": "minor"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -2114,7 +2114,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -2242,7 +2242,7 @@
               "type": "minor"
             },
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "major"
             }
           ]
@@ -2260,7 +2260,7 @@
               "type": "minor"
             },
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "major"
             }
           ]
@@ -2547,7 +2547,7 @@
           "file": "frontend/package.json",
           "name": "typescript-eslint",
           "datasource": "npm",
-          "current": "8.77.0",
+          "current": "8.79.0",
           "skip": null,
           "updates": []
         },
@@ -3062,7 +3062,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -3177,7 +3177,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -3251,7 +3251,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "1.26.2",
+              "version": "1.26.3",
               "type": "minor"
             }
           ]
@@ -3265,7 +3265,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -3574,7 +3574,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -3883,11 +3883,11 @@
           "file": ".github/workflows/build-and-publish.yml",
           "name": "pnpm",
           "datasource": "npm",
-          "current": "10.34.10",
+          "current": "10.34.11",
           "skip": null,
           "updates": [
             {
-              "version": "12.30.1",
+              "version": "12.31.0",
               "type": "major"
             }
           ]
@@ -4095,7 +4095,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -4165,7 +4165,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -4359,11 +4359,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -4373,11 +4373,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -4396,7 +4396,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -5072,7 +5072,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -5142,7 +5142,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -5332,11 +5332,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -5346,11 +5346,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -5369,7 +5369,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -5465,7 +5465,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "10.0.0",
+              "version": "10.0.1",
               "type": "major"
             }
           ]
@@ -5651,7 +5651,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "29.4.15",
+              "version": "29.4.16",
               "type": "major"
             }
           ]
@@ -6437,7 +6437,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -6521,7 +6521,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -7010,7 +7010,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -7080,7 +7080,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -7306,11 +7306,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -7320,11 +7320,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -7343,7 +7343,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -7659,6 +7659,20 @@
         {
           "manager": "github-actions",
           "file": ".github/workflows/build-and-publish.yml",
+          "name": "actions/upload-artifact",
+          "datasource": "github-tags",
+          "current": "v7.0.2",
+          "skip": null,
+          "updates": [
+            {
+              "version": null,
+              "type": "pinDigest"
+            }
+          ]
+        },
+        {
+          "manager": "github-actions",
+          "file": ".github/workflows/build-and-publish.yml",
           "name": "actions/checkout",
           "datasource": "github-tags",
           "current": "v6.1.0",
@@ -7680,6 +7694,20 @@
           "name": "actions/setup-java",
           "datasource": "github-tags",
           "current": "v6.3.0",
+          "skip": null,
+          "updates": [
+            {
+              "version": null,
+              "type": "pinDigest"
+            }
+          ]
+        },
+        {
+          "manager": "github-actions",
+          "file": ".github/workflows/build-and-publish.yml",
+          "name": "actions/download-artifact",
+          "datasource": "github-tags",
+          "current": "v8.0.2",
           "skip": null,
           "updates": [
             {
@@ -7940,7 +7968,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "9.9.1",
+              "version": "9.9.3",
               "type": "major"
             }
           ]
@@ -7968,7 +7996,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -8116,7 +8144,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -8158,7 +8186,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "1.26.2",
+              "version": "1.26.3",
               "type": "minor"
             }
           ]
@@ -8222,7 +8250,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -8526,7 +8554,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -8678,11 +8706,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -8692,11 +8720,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -8715,7 +8743,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         }
@@ -9168,7 +9196,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -9242,7 +9270,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -9302,7 +9330,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -9570,7 +9598,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -9824,11 +9852,11 @@
           "file": ".github/workflows/build-and-publish.yml",
           "name": "pnpm",
           "datasource": "npm",
-          "current": "10.34.10",
+          "current": "10.34.11",
           "skip": null,
           "updates": [
             {
-              "version": "12.30.1",
+              "version": "12.31.0",
               "type": "major"
             }
           ]
@@ -9955,7 +9983,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -10025,7 +10053,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -10219,11 +10247,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -10233,11 +10261,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -10256,7 +10284,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -10644,11 +10672,11 @@
           "file": ".github/workflows/build-and-publish.yml",
           "name": "pnpm",
           "datasource": "npm",
-          "current": "10.34.10",
+          "current": "10.34.11",
           "skip": null,
           "updates": [
             {
-              "version": "12.30.1",
+              "version": "12.31.0",
               "type": "major"
             }
           ]
@@ -10879,7 +10907,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -10949,7 +10977,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -11143,11 +11171,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -11157,11 +11185,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -11180,7 +11208,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -11679,7 +11707,7 @@
           "file": "requirements.txt",
           "name": "fastapi",
           "datasource": "pypi",
-          "current": "0.168.5",
+          "current": "0.170.9",
           "skip": null,
           "updates": []
         },
@@ -11840,7 +11868,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "4.23.16",
+              "version": "4.23.18",
               "type": "patch"
             }
           ]
@@ -12048,11 +12076,11 @@
           "file": ".github/workflows/build-and-publish.yml",
           "name": "pnpm",
           "datasource": "npm",
-          "current": "10.34.10",
+          "current": "10.34.11",
           "skip": null,
           "updates": [
             {
-              "version": "12.30.1",
+              "version": "12.31.0",
               "type": "major"
             }
           ]
@@ -12151,6 +12179,24 @@
           "current": "1.2.0",
           "skip": "disabled",
           "updates": []
+        },
+        {
+          "manager": "maven",
+          "file": "pom.xml",
+          "name": "org.mnode.ical4j:ical4j",
+          "datasource": "maven",
+          "current": "3.2.10",
+          "skip": null,
+          "updates": [
+            {
+              "version": "3.2.19",
+              "type": "patch"
+            },
+            {
+              "version": "4.5.2",
+              "type": "major"
+            }
+          ]
         },
         {
           "manager": "maven",
@@ -12315,7 +12361,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -12385,7 +12431,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -12579,11 +12625,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -12593,11 +12639,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -12616,7 +12662,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -14571,7 +14617,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "1.10.1",
+              "version": "1.10.2",
               "type": "minor"
             }
           ]
@@ -15484,7 +15530,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "1.10.1",
+              "version": "1.10.2",
               "type": "minor"
             }
           ]
@@ -16205,7 +16251,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -16279,7 +16325,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -16477,7 +16523,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -16505,7 +16551,7 @@
           "file": "auth/frontend/package.json",
           "name": "dompurify",
           "datasource": "npm",
-          "current": "3.5.2",
+          "current": "3.5.3",
           "skip": null,
           "updates": []
         },
@@ -16610,7 +16656,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -16684,7 +16730,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -17026,7 +17072,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -17140,7 +17186,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -17214,7 +17260,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -18294,7 +18340,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -18368,7 +18414,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -18580,7 +18626,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -18603,7 +18649,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "6.7.4",
+              "version": "6.7.5",
               "type": "minor"
             }
           ]
@@ -18718,7 +18764,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -18792,7 +18838,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -19125,7 +19171,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -19244,7 +19290,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -19368,7 +19414,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -19442,7 +19488,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -19775,7 +19821,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -19889,7 +19935,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -19990,7 +20036,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -20674,7 +20720,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -20744,7 +20790,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -21215,7 +21261,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -21327,7 +21373,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -21521,11 +21567,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -21535,11 +21581,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -21558,7 +21604,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -21834,6 +21880,20 @@
         {
           "manager": "github-actions",
           "file": ".github/workflows/build-and-publish.yml",
+          "name": "actions/upload-artifact",
+          "datasource": "github-tags",
+          "current": "v7.0.2",
+          "skip": null,
+          "updates": [
+            {
+              "version": null,
+              "type": "pinDigest"
+            }
+          ]
+        },
+        {
+          "manager": "github-actions",
+          "file": ".github/workflows/build-and-publish.yml",
           "name": "actions/checkout",
           "datasource": "github-tags",
           "current": "v6.1.0",
@@ -21855,6 +21915,20 @@
           "name": "actions/setup-java",
           "datasource": "github-tags",
           "current": "v6.3.0",
+          "skip": null,
+          "updates": [
+            {
+              "version": null,
+              "type": "pinDigest"
+            }
+          ]
+        },
+        {
+          "manager": "github-actions",
+          "file": ".github/workflows/build-and-publish.yml",
+          "name": "actions/download-artifact",
+          "datasource": "github-tags",
+          "current": "v8.0.2",
           "skip": null,
           "updates": [
             {
@@ -22215,7 +22289,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "16.0.2",
+              "version": "16.0.3",
               "type": "major"
             }
           ]
@@ -22326,7 +22400,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "16.0.2",
+              "version": "16.0.3",
               "type": "major"
             }
           ]
@@ -22409,7 +22483,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "16.0.2",
+              "version": "16.0.3",
               "type": "major"
             }
           ]
@@ -22492,7 +22566,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "16.0.2",
+              "version": "16.0.3",
               "type": "major"
             }
           ]
@@ -22816,7 +22890,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -22830,7 +22904,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -23190,7 +23264,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -23222,7 +23296,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -23327,7 +23401,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -23373,7 +23447,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -23447,11 +23521,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -23461,11 +23535,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -23484,7 +23558,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -23682,7 +23756,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "v3.1.0",
+              "version": "v3.1.1",
               "type": "major"
             },
             {
@@ -24014,7 +24088,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "1.10.1",
+              "version": "1.10.2",
               "type": "minor"
             }
           ]
@@ -24593,7 +24667,7 @@
               "type": "minor"
             },
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "major"
             }
           ]
@@ -24780,7 +24854,7 @@
               "type": "minor"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -24931,7 +25005,7 @@
               "type": "minor"
             },
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "major"
             }
           ]
@@ -25068,7 +25142,7 @@
               "type": "minor"
             },
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "major"
             }
           ]
@@ -25086,7 +25160,7 @@
               "type": "minor"
             },
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "major"
             }
           ]
@@ -25437,7 +25511,7 @@
           "file": "formulaire-public/frontend/package.json",
           "name": "typescript-eslint",
           "datasource": "npm",
-          "current": "8.77.0",
+          "current": "8.79.0",
           "skip": null,
           "updates": []
         },
@@ -26133,7 +26207,7 @@
               "type": "minor"
             },
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "major"
             }
           ]
@@ -26169,7 +26243,7 @@
               "type": "minor"
             },
             {
-              "version": "8.10.1",
+              "version": "8.10.2",
               "type": "major"
             }
           ]
@@ -26375,7 +26449,7 @@
               "type": "minor"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -26526,7 +26600,7 @@
               "type": "minor"
             },
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "major"
             }
           ]
@@ -26663,7 +26737,7 @@
               "type": "minor"
             },
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "major"
             }
           ]
@@ -26681,7 +26755,7 @@
               "type": "minor"
             },
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "major"
             }
           ]
@@ -27064,7 +27138,7 @@
           "file": "formulaire/frontend/package.json",
           "name": "typescript-eslint",
           "datasource": "npm",
-          "current": "8.77.0",
+          "current": "8.79.0",
           "skip": null,
           "updates": []
         },
@@ -27362,11 +27436,11 @@
           "file": ".github/workflows/build-and-publish.yml",
           "name": "pnpm",
           "datasource": "npm",
-          "current": "10.34.10",
+          "current": "10.34.11",
           "skip": null,
           "updates": [
             {
-              "version": "12.30.1",
+              "version": "12.31.0",
               "type": "major"
             }
           ]
@@ -27506,7 +27580,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -27576,7 +27650,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -27770,11 +27844,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -27784,11 +27858,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -27807,7 +27881,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -29078,7 +29152,7 @@
           "file": "backend/pom.xml",
           "name": "org.entcore:common",
           "datasource": "maven",
-          "current": "6.16.8-patched",
+          "current": "6.16.14-patched",
           "skip": "disabled",
           "updates": []
         },
@@ -29096,7 +29170,7 @@
           "file": "backend/pom.xml",
           "name": "org.entcore:session",
           "datasource": "maven",
-          "current": "6.16.8-patched",
+          "current": "6.16.14-patched",
           "skip": "disabled",
           "updates": []
         },
@@ -29415,7 +29489,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -29530,7 +29604,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -29788,7 +29862,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -29853,7 +29927,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -29913,11 +29987,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -29927,11 +30001,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -29950,7 +30024,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         }
@@ -30655,7 +30729,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "major"
             }
           ]
@@ -30729,7 +30803,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "11.0.40",
+              "version": "11.0.44",
               "type": "major"
             }
           ]
@@ -30743,7 +30817,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "6.1.13",
+              "version": "6.1.15",
               "type": "major"
             }
           ]
@@ -30785,7 +30859,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "3.1.2",
+              "version": "3.1.3",
               "type": "patch"
             }
           ]
@@ -30950,7 +31024,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -31020,7 +31094,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "9.3.2",
+              "version": "9.3.3",
               "type": "patch"
             }
           ]
@@ -31171,7 +31245,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "major"
             }
           ]
@@ -31599,7 +31673,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -31728,11 +31802,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -31742,11 +31816,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -31765,7 +31839,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         }
@@ -31874,6 +31948,20 @@
         {
           "manager": "github-actions",
           "file": ".github/workflows/build-and-publish.yml",
+          "name": "actions/upload-artifact",
+          "datasource": "github-tags",
+          "current": "v7.0.2",
+          "skip": null,
+          "updates": [
+            {
+              "version": null,
+              "type": "pinDigest"
+            }
+          ]
+        },
+        {
+          "manager": "github-actions",
+          "file": ".github/workflows/build-and-publish.yml",
           "name": "actions/checkout",
           "datasource": "github-tags",
           "current": "v6.1.0",
@@ -31895,6 +31983,20 @@
           "name": "actions/setup-java",
           "datasource": "github-tags",
           "current": "v6.3.0",
+          "skip": null,
+          "updates": [
+            {
+              "version": null,
+              "type": "pinDigest"
+            }
+          ]
+        },
+        {
+          "manager": "github-actions",
+          "file": ".github/workflows/build-and-publish.yml",
+          "name": "actions/download-artifact",
+          "datasource": "github-tags",
+          "current": "v8.0.2",
           "skip": null,
           "updates": [
             {
@@ -32126,7 +32228,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -32250,7 +32352,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -32324,7 +32426,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -32641,7 +32743,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -32793,11 +32895,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -32807,11 +32909,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -32830,7 +32932,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         }
@@ -34131,7 +34233,7 @@
           "file": "pom.xml",
           "name": "org.entcore:common",
           "datasource": "maven",
-          "current": "6.16.8-patched",
+          "current": "6.16.14-patched",
           "skip": "disabled",
           "updates": []
         },
@@ -34584,7 +34686,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "v3.1.0",
+              "version": "v3.1.1",
               "type": "major"
             },
             {
@@ -34757,7 +34859,7 @@
           "file": "backend/pom.xml",
           "name": "org.entcore:common",
           "datasource": "maven",
-          "current": "6.16.8-patched",
+          "current": "6.16.14-patched",
           "skip": "disabled",
           "updates": []
         },
@@ -34775,7 +34877,7 @@
           "file": "backend/pom.xml",
           "name": "org.entcore:session",
           "datasource": "maven",
-          "current": "6.16.8-patched",
+          "current": "6.16.14-patched",
           "skip": "disabled",
           "updates": []
         },
@@ -35152,7 +35254,7 @@
               "type": "minor"
             },
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "major"
             }
           ]
@@ -35376,7 +35478,7 @@
               "type": "minor"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -35446,7 +35548,7 @@
           "file": "frontend/package.json",
           "name": "typescript-eslint",
           "datasource": "npm",
-          "current": "8.77.0",
+          "current": "8.79.0",
           "skip": null,
           "updates": []
         },
@@ -35554,7 +35656,7 @@
               "type": "minor"
             },
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "major"
             }
           ]
@@ -35640,7 +35742,7 @@
               "type": "minor"
             },
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "major"
             }
           ]
@@ -35658,7 +35760,7 @@
               "type": "minor"
             },
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "major"
             }
           ]
@@ -38244,7 +38346,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "3.4.0",
+              "version": "3.4.1",
               "type": "minor"
             }
           ]
@@ -38258,7 +38360,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "3.4.0",
+              "version": "3.4.1",
               "type": "minor"
             }
           ]
@@ -38272,7 +38374,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "3.4.0",
+              "version": "3.4.1",
               "type": "minor"
             }
           ]
@@ -38550,7 +38652,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "1.96.0",
+              "version": "1.97.0",
               "type": "major"
             }
           ]
@@ -38638,7 +38740,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "4.19.2",
+              "version": "4.19.3",
               "type": "minor"
             }
           ]
@@ -39053,7 +39155,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "1.55.0",
+              "version": "1.55.1",
               "type": "minor"
             }
           ]
@@ -39090,7 +39192,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "2.0.23",
+              "version": "2.0.27",
               "type": "patch"
             }
           ]
@@ -39146,7 +39248,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "0.13.5",
+              "version": "0.13.6",
               "type": "patch"
             }
           ]
@@ -39718,6 +39820,50 @@
         {
           "level": 40,
           "message": null
+        },
+        {
+          "level": 40,
+          "message": null
+        },
+        {
+          "level": 40,
+          "message": null
+        },
+        {
+          "level": 40,
+          "message": null
+        },
+        {
+          "level": 40,
+          "message": null
+        },
+        {
+          "level": 40,
+          "message": null
+        },
+        {
+          "level": 40,
+          "message": null
+        },
+        {
+          "level": 40,
+          "message": null
+        },
+        {
+          "level": 40,
+          "message": null
+        },
+        {
+          "level": 40,
+          "message": null
+        },
+        {
+          "level": 40,
+          "message": null
+        },
+        {
+          "level": 40,
+          "message": null
         }
       ],
       "deps": [
@@ -40231,7 +40377,7 @@
           "file": ".github/workflows/mobile-ios-build.yml",
           "name": "ruby/setup-ruby",
           "datasource": "github-tags",
-          "current": "v1.351.0",
+          "current": "v1.353.0",
           "skip": null,
           "updates": []
         },
@@ -40285,7 +40431,7 @@
               "type": "minor"
             },
             {
-              "version": "4.0.10",
+              "version": "4.1.0",
               "type": "major"
             }
           ]
@@ -40377,7 +40523,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "4.0.127",
+              "version": "4.0.129",
               "type": "major"
             }
           ]
@@ -40391,7 +40537,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "4.0.148",
+              "version": "4.0.150",
               "type": "major"
             }
           ]
@@ -40405,7 +40551,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "4.0.143",
+              "version": "4.0.145",
               "type": "major"
             }
           ]
@@ -40419,7 +40565,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "4.0.214",
+              "version": "4.0.219",
               "type": "major"
             }
           ]
@@ -40578,7 +40724,7 @@
               "type": "minor"
             },
             {
-              "version": "6.0.0",
+              "version": "6.0.1",
               "type": "major"
             }
           ]
@@ -40614,7 +40760,7 @@
               "type": "minor"
             },
             {
-              "version": "6.0.0",
+              "version": "6.0.1",
               "type": "major"
             }
           ]
@@ -40632,7 +40778,7 @@
               "type": "minor"
             },
             {
-              "version": "6.0.0",
+              "version": "6.0.1",
               "type": "major"
             }
           ]
@@ -40979,7 +41125,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "11.29.0",
+              "version": "11.30.0",
               "type": "major"
             }
           ]
@@ -41002,7 +41148,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "9.3.7",
+              "version": "9.3.8",
               "type": "major"
             }
           ]
@@ -41166,7 +41312,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "7.1.18",
+              "version": "7.1.23",
               "type": "major"
             }
           ]
@@ -41180,7 +41326,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "6.7.4",
+              "version": "6.7.5",
               "type": "minor"
             }
           ]
@@ -41267,7 +41413,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "15.0.3",
+              "version": "15.0.4",
               "type": "major"
             },
             {
@@ -41363,7 +41509,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "11.6.6",
+              "version": "11.6.8",
               "type": "minor"
             }
           ]
@@ -41419,7 +41565,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "16.5.3",
+              "version": "16.6.0",
               "type": "minor"
             }
           ]
@@ -41543,7 +41689,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -41639,7 +41785,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "9.3.32",
+              "version": "9.3.34",
               "type": "patch"
             }
           ]
@@ -41869,7 +42015,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "major"
             }
           ]
@@ -42009,7 +42155,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -42023,7 +42169,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "17.1.0",
+              "version": "17.2.0",
               "type": "major"
             }
           ]
@@ -42046,11 +42192,11 @@
           "skip": null,
           "updates": [
             {
-              "version": "16.15.0",
+              "version": "16.16.0",
               "type": "minor"
             },
             {
-              "version": "17.1.0",
+              "version": "17.2.0",
               "type": "major"
             }
           ]
@@ -42175,7 +42321,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.4.4",
+              "version": "18.4.5",
               "type": "major"
             }
           ]
@@ -42632,7 +42778,7 @@
           "file": "docs/package.json",
           "name": "@tanstack/react-query",
           "datasource": "npm",
-          "current": "5.108.10",
+          "current": "5.109.0",
           "skip": null,
           "updates": []
         },
@@ -42645,7 +42791,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "27.2.16",
+              "version": "27.2.17",
               "type": "major"
             }
           ]
@@ -42700,7 +42846,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -42959,7 +43105,7 @@
               "type": "minor"
             },
             {
-              "version": "18.2.0",
+              "version": "18.3.0",
               "type": "major"
             }
           ]
@@ -43156,7 +43302,7 @@
               "type": "minor"
             },
             {
-              "version": "6.0.0",
+              "version": "6.0.1",
               "type": "major"
             }
           ]
@@ -43174,7 +43320,7 @@
               "type": "minor"
             },
             {
-              "version": "6.0.0",
+              "version": "6.0.1",
               "type": "major"
             }
           ]
@@ -43192,7 +43338,7 @@
               "type": "minor"
             },
             {
-              "version": "6.0.0",
+              "version": "6.0.1",
               "type": "major"
             }
           ]
@@ -43328,7 +43474,7 @@
               "type": "minor"
             },
             {
-              "version": "6.7.4",
+              "version": "6.7.5",
               "type": "major"
             }
           ]
@@ -43369,7 +43515,7 @@
               "type": "patch"
             },
             {
-              "version": "6.1.13",
+              "version": "6.1.15",
               "type": "major"
             }
           ]
@@ -43586,10 +43732,6 @@
             {
               "version": "1.0.42",
               "type": "patch"
-            },
-            {
-              "version": "2.0.11",
-              "type": "major"
             }
           ]
         },
@@ -43675,7 +43817,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -43924,7 +44066,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -44053,7 +44195,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -44159,7 +44301,7 @@
               "type": "minor"
             },
             {
-              "version": "6.0.0",
+              "version": "6.0.1",
               "type": "major"
             }
           ]
@@ -44177,7 +44319,7 @@
               "type": "minor"
             },
             {
-              "version": "6.0.0",
+              "version": "6.0.1",
               "type": "major"
             }
           ]
@@ -44195,7 +44337,7 @@
               "type": "minor"
             },
             {
-              "version": "6.0.0",
+              "version": "6.0.1",
               "type": "major"
             }
           ]
@@ -44331,7 +44473,7 @@
               "type": "minor"
             },
             {
-              "version": "6.7.4",
+              "version": "6.7.5",
               "type": "major"
             }
           ]
@@ -44372,7 +44514,7 @@
               "type": "patch"
             },
             {
-              "version": "6.1.13",
+              "version": "6.1.15",
               "type": "major"
             }
           ]
@@ -44575,10 +44717,6 @@
             {
               "version": "1.0.42",
               "type": "patch"
-            },
-            {
-              "version": "2.0.11",
-              "type": "major"
             }
           ]
         },
@@ -44664,7 +44802,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -44913,7 +45051,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -45056,7 +45194,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -45660,7 +45798,7 @@
               "type": "minor"
             },
             {
-              "version": "5.3.0",
+              "version": "5.8.0",
               "type": "major"
             }
           ]
@@ -45757,7 +45895,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -45849,7 +45987,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -46009,7 +46147,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -46294,7 +46432,7 @@
               "type": "patch"
             },
             {
-              "version": "6.1.13",
+              "version": "6.1.15",
               "type": "major"
             }
           ]
@@ -46433,10 +46571,6 @@
             {
               "version": "1.0.42",
               "type": "patch"
-            },
-            {
-              "version": "2.0.11",
-              "type": "major"
             }
           ]
         },
@@ -46508,7 +46642,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "11.1.0",
+              "version": "11.1.2",
               "type": "major"
             }
           ]
@@ -46522,7 +46656,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -46700,7 +46834,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -46805,7 +46939,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -50408,7 +50542,7 @@
               "type": "patch"
             },
             {
-              "version": "6.1.6",
+              "version": "6.1.7",
               "type": "major"
             }
           ]
@@ -50454,7 +50588,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "4.14.1",
+              "version": "4.14.2",
               "type": "major"
             }
           ]
@@ -50510,7 +50644,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "22.3.4",
+              "version": "22.3.6",
               "type": "major"
             }
           ]
@@ -50603,7 +50737,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "22.3.4",
+              "version": "22.3.6",
               "type": "major"
             }
           ]
@@ -50705,7 +50839,7 @@
               "type": "minor"
             },
             {
-              "version": "6.0.0",
+              "version": "6.0.1",
               "type": "major"
             }
           ]
@@ -50723,7 +50857,7 @@
               "type": "minor"
             },
             {
-              "version": "6.0.0",
+              "version": "6.0.1",
               "type": "major"
             }
           ]
@@ -51000,7 +51134,7 @@
               "type": "minor"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -51101,7 +51235,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "2.2.1",
+              "version": "2.2.3",
               "type": "minor"
             }
           ]
@@ -51746,7 +51880,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "22.3.4",
+              "version": "22.3.6",
               "type": "major"
             }
           ]
@@ -51810,7 +51944,7 @@
               "type": "patch"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -51828,7 +51962,7 @@
               "type": "patch"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -51860,7 +51994,7 @@
               "type": "patch"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -51878,7 +52012,7 @@
               "type": "patch"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -51896,7 +52030,7 @@
               "type": "patch"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -51914,7 +52048,7 @@
               "type": "patch"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -51932,7 +52066,7 @@
               "type": "patch"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -51950,7 +52084,7 @@
               "type": "patch"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -51968,7 +52102,7 @@
               "type": "patch"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -51986,7 +52120,7 @@
               "type": "patch"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -52004,7 +52138,7 @@
               "type": "patch"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -52022,7 +52156,7 @@
               "type": "patch"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -52040,7 +52174,7 @@
               "type": "patch"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -52058,7 +52192,7 @@
               "type": "patch"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -52076,7 +52210,7 @@
               "type": "patch"
             },
             {
-              "version": "24.1.1",
+              "version": "24.2.1",
               "type": "major"
             }
           ]
@@ -52090,7 +52224,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "2.44.1",
+              "version": "2.45.0",
               "type": "minor"
             }
           ]
@@ -52140,7 +52274,7 @@
               "type": "minor"
             },
             {
-              "version": "11.1.0",
+              "version": "11.1.2",
               "type": "major"
             }
           ]
@@ -52158,7 +52292,7 @@
               "type": "minor"
             },
             {
-              "version": "11.1.0",
+              "version": "11.1.2",
               "type": "major"
             }
           ]
@@ -52176,7 +52310,7 @@
               "type": "minor"
             },
             {
-              "version": "11.1.0",
+              "version": "11.1.2",
               "type": "major"
             }
           ]
@@ -52217,7 +52351,7 @@
               "type": "minor"
             },
             {
-              "version": "11.1.0",
+              "version": "11.1.2",
               "type": "major"
             }
           ]
@@ -52355,7 +52489,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -52369,7 +52503,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -52387,7 +52521,7 @@
               "type": "minor"
             },
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "major"
             }
           ]
@@ -52401,7 +52535,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -52646,7 +52780,7 @@
               "type": "patch"
             },
             {
-              "version": "11.1.0",
+              "version": "11.1.2",
               "type": "major"
             }
           ]
@@ -52660,11 +52794,11 @@
           "skip": null,
           "updates": [
             {
-              "version": "7.0.6",
+              "version": "7.0.7",
               "type": "patch"
             },
             {
-              "version": "9.1.0",
+              "version": "9.1.2",
               "type": "major"
             }
           ]
@@ -52715,7 +52849,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "17.0.3",
+              "version": "18.0.0",
               "type": "major"
             }
           ]
@@ -52887,7 +53021,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "6.1.6",
+              "version": "6.1.7",
               "type": "minor"
             }
           ]
@@ -52961,7 +53095,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "29.4.15",
+              "version": "29.4.16",
               "type": "patch"
             }
           ]
@@ -53007,7 +53141,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -53021,11 +53155,11 @@
           "skip": null,
           "updates": [
             {
-              "version": "6.11.5",
+              "version": "6.11.6",
               "type": "minor"
             },
             {
-              "version": "7.2.0",
+              "version": "7.2.1",
               "type": "major"
             }
           ]
@@ -53347,7 +53481,7 @@
               "type": "patch"
             },
             {
-              "version": "11.1.0",
+              "version": "11.1.2",
               "type": "major"
             }
           ]
@@ -53361,7 +53495,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -53690,14 +53824,9 @@
           "file": "helm/github-runner/image/Dockerfile",
           "name": "ghcr.io/actions/actions-runner",
           "datasource": "docker",
-          "current": "2.338.0",
+          "current": "2.339.1",
           "skip": null,
-          "updates": [
-            {
-              "version": "2.339.1",
-              "type": "minor"
-            }
-          ]
+          "updates": []
         },
         {
           "manager": "dockerfile",
@@ -54527,7 +54656,7 @@
               "type": "minor"
             },
             {
-              "version": "33.0.8",
+              "version": "33.0.9",
               "type": "major"
             }
           ]
@@ -55170,7 +55299,7 @@
           "file": "helm/github-runner/values.yaml",
           "name": "ghcr.io/open-ent/github-runner",
           "datasource": "docker",
-          "current": "2.338.0",
+          "current": "2.339.1",
           "skip": null,
           "updates": []
         },
@@ -55183,7 +55312,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "v2.1.1",
+              "version": "v2.1.2",
               "type": "major"
             }
           ]
@@ -55357,6 +55486,15 @@
         {
           "manager": "helm-values",
           "file": "helm/speech-index/values.yaml",
+          "name": "ghcr.io/open-ent/speech-index-phonetiseur",
+          "datasource": "docker",
+          "current": "main",
+          "skip": "invalid-value",
+          "updates": []
+        },
+        {
+          "manager": "helm-values",
+          "file": "helm/speech-index/values.yaml",
           "name": "ghcr.io/open-ent/speech-index-moteur",
           "datasource": "docker",
           "current": "main",
@@ -55412,7 +55550,7 @@
               "type": "patch"
             },
             {
-              "version": "v1.3.2",
+              "version": "v1.4.0",
               "type": "major"
             }
           ]
@@ -56546,7 +56684,7 @@
               "type": "patch"
             },
             {
-              "version": "11.1.0",
+              "version": "11.1.2",
               "type": "major"
             }
           ]
@@ -56564,7 +56702,7 @@
               "type": "patch"
             },
             {
-              "version": "11.1.0",
+              "version": "11.1.2",
               "type": "major"
             }
           ]
@@ -56582,7 +56720,7 @@
               "type": "patch"
             },
             {
-              "version": "11.1.0",
+              "version": "11.1.2",
               "type": "major"
             }
           ]
@@ -56600,7 +56738,7 @@
               "type": "patch"
             },
             {
-              "version": "11.1.0",
+              "version": "11.1.2",
               "type": "major"
             }
           ]
@@ -56660,7 +56798,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "2.11.17",
+              "version": "2.11.18",
               "type": "minor"
             }
           ]
@@ -56674,7 +56812,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -56688,7 +56826,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -56784,7 +56922,7 @@
               "type": "minor"
             },
             {
-              "version": "11.1.0",
+              "version": "11.1.2",
               "type": "major"
             }
           ]
@@ -57003,7 +57141,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "0.24.12",
+              "version": "0.24.13",
               "type": "minor"
             }
           ]
@@ -57062,7 +57200,7 @@
               "type": "minor"
             },
             {
-              "version": "18.2.0",
+              "version": "18.3.0",
               "type": "major"
             }
           ]
@@ -57352,7 +57490,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "2.0.10",
+              "version": "2.0.11",
               "type": "patch"
             }
           ]
@@ -57424,7 +57562,7 @@
               "type": "patch"
             },
             {
-              "version": "6.1.6",
+              "version": "6.1.7",
               "type": "major"
             }
           ]
@@ -57461,7 +57599,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "4.14.1",
+              "version": "4.14.2",
               "type": "major"
             }
           ]
@@ -58184,7 +58322,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "11.29.0",
+              "version": "11.30.0",
               "type": "major"
             }
           ]
@@ -58823,7 +58961,7 @@
               "type": "patch"
             },
             {
-              "version": "6.7.4",
+              "version": "6.7.5",
               "type": "major"
             }
           ]
@@ -58864,7 +59002,7 @@
               "type": "minor"
             },
             {
-              "version": "5.3.0",
+              "version": "5.8.0",
               "type": "major"
             }
           ]
@@ -58896,7 +59034,7 @@
               "type": "patch"
             },
             {
-              "version": "6.1.13",
+              "version": "6.1.15",
               "type": "major"
             }
           ]
@@ -58910,7 +59048,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "0.19.1",
+              "version": "0.19.5",
               "type": "minor"
             }
           ]
@@ -59090,10 +59228,6 @@
             {
               "version": "1.0.42",
               "type": "patch"
-            },
-            {
-              "version": "2.0.11",
-              "type": "major"
             }
           ]
         },
@@ -59174,7 +59308,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -59577,7 +59711,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "13.0.7",
+              "version": "15.0.14",
               "type": "major"
             }
           ]
@@ -59727,7 +59861,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -59741,7 +59875,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -60054,7 +60188,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -60123,7 +60257,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -60338,11 +60472,11 @@
           "file": ".github/workflows/build-and-publish.yml",
           "name": "pnpm",
           "datasource": "npm",
-          "current": "10.34.10",
+          "current": "10.34.11",
           "skip": null,
           "updates": [
             {
-              "version": "12.30.1",
+              "version": "12.31.0",
               "type": "major"
             }
           ]
@@ -60402,6 +60536,15 @@
           "updates": []
         },
         {
+          "manager": "maven",
+          "file": "pom.xml",
+          "name": "junit:junit",
+          "datasource": "maven",
+          "current": "4.13.2",
+          "skip": null,
+          "updates": []
+        },
+        {
           "manager": "npm",
           "file": "frontend/package.json",
           "name": "@open-ent/bootstrap",
@@ -60437,7 +60580,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -60507,7 +60650,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -60701,11 +60844,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -60715,11 +60858,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -60738,7 +60881,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -61163,7 +61306,7 @@
           "file": "pom.xml",
           "name": "org.entcore:common",
           "datasource": "maven",
-          "current": "6.16.8-patched",
+          "current": "6.16.14-patched",
           "skip": "disabled",
           "updates": []
         },
@@ -61181,7 +61324,7 @@
           "file": "pom.xml",
           "name": "org.entcore:session",
           "datasource": "maven",
-          "current": "6.16.8-patched",
+          "current": "6.16.14-patched",
           "skip": "disabled",
           "updates": []
         },
@@ -61201,6 +61344,33 @@
           "datasource": "maven",
           "current": "2.2.1",
           "skip": "disabled",
+          "updates": []
+        },
+        {
+          "manager": "maven",
+          "file": "pom.xml",
+          "name": "junit:junit",
+          "datasource": "maven",
+          "current": "4.13.2",
+          "skip": null,
+          "updates": []
+        },
+        {
+          "manager": "maven",
+          "file": "pom.xml",
+          "name": "org.mockito:mockito-core",
+          "datasource": "maven",
+          "current": "4.11.0",
+          "skip": null,
+          "updates": []
+        },
+        {
+          "manager": "maven",
+          "file": "pom.xml",
+          "name": "org.mockito:mockito-inline",
+          "datasource": "maven",
+          "current": "4.11.0",
+          "skip": null,
           "updates": []
         },
         {
@@ -61523,11 +61693,11 @@
           "file": ".github/workflows/build-and-publish.yml",
           "name": "pnpm",
           "datasource": "npm",
-          "current": "10.34.10",
+          "current": "10.34.11",
           "skip": null,
           "updates": [
             {
-              "version": "12.30.1",
+              "version": "12.31.0",
               "type": "major"
             }
           ]
@@ -61631,7 +61801,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -61705,7 +61875,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -62289,7 +62459,7 @@
           "file": "backend/pom.xml",
           "name": "org.entcore:common",
           "datasource": "maven",
-          "current": "6.16.8-patched",
+          "current": "6.16.14-patched",
           "skip": "disabled",
           "updates": []
         },
@@ -62481,7 +62651,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -62508,7 +62678,7 @@
               "type": "minor"
             },
             {
-              "version": "15.0.3",
+              "version": "15.0.4",
               "type": "major"
             },
             {
@@ -62604,7 +62774,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -62646,7 +62816,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -63032,11 +63202,11 @@
           "file": ".github/workflows/build-and-publish.yml",
           "name": "pnpm",
           "datasource": "npm",
-          "current": "10.34.10",
+          "current": "10.34.11",
           "skip": null,
           "updates": [
             {
-              "version": "12.30.1",
+              "version": "12.31.0",
               "type": "major"
             }
           ]
@@ -63216,6 +63386,24 @@
         {
           "manager": "maven",
           "file": "pom.xml",
+          "name": "org.junit.vintage:junit-vintage-engine",
+          "datasource": "maven",
+          "current": "5.1.0",
+          "skip": null,
+          "updates": [
+            {
+              "version": "5.14.5",
+              "type": "minor"
+            },
+            {
+              "version": "6.1.3",
+              "type": "major"
+            }
+          ]
+        },
+        {
+          "manager": "maven",
+          "file": "pom.xml",
           "name": "org.mockito:mockito-core",
           "datasource": "maven",
           "current": "2.28.2",
@@ -63257,11 +63445,16 @@
         {
           "manager": "maven",
           "file": "pom.xml",
-          "name": "org.powermock:powermock-module-testng",
+          "name": "net.minidev:json-smart",
           "datasource": "maven",
-          "current": "2.0.2",
-          "skip": "disabled",
-          "updates": []
+          "current": "2.5.1",
+          "skip": null,
+          "updates": [
+            {
+              "version": "2.5.2",
+              "type": "patch"
+            }
+          ]
         },
         {
           "manager": "maven",
@@ -63412,7 +63605,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -63482,7 +63675,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -63676,11 +63869,11 @@
           "file": "incidents/frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -63690,11 +63883,11 @@
           "file": "incidents/frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -63713,7 +63906,7 @@
           "file": "incidents/frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -63753,7 +63946,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -63823,7 +64016,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -64017,11 +64210,11 @@
           "file": "massmailing/frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -64031,11 +64224,11 @@
           "file": "massmailing/frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -64054,7 +64247,7 @@
           "file": "massmailing/frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -64427,7 +64620,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -64497,7 +64690,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -64691,11 +64884,11 @@
           "file": "presences/frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -64705,11 +64898,11 @@
           "file": "presences/frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -64728,7 +64921,7 @@
           "file": "presences/frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -64768,7 +64961,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -64838,7 +65031,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -65032,11 +65225,11 @@
           "file": "statistics-presences/frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -65046,11 +65239,11 @@
           "file": "statistics-presences/frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -65069,14 +65262,19 @@
           "file": "statistics-presences/frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         }
       ]
     },
     "open-ent/rack": {
-      "problems": [],
+      "problems": [
+        {
+          "level": 40,
+          "message": null
+        }
+      ],
       "deps": [
         {
           "manager": "docker-compose",
@@ -65366,7 +65564,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "1.9.12",
+              "version": "1.9.13",
               "type": "minor"
             }
           ]
@@ -65462,7 +65660,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -65489,7 +65687,7 @@
               "type": "minor"
             },
             {
-              "version": "6.7.4",
+              "version": "6.7.5",
               "type": "major"
             }
           ]
@@ -65622,7 +65820,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -65709,7 +65907,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -66017,7 +66215,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -66318,7 +66516,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -66461,11 +66659,11 @@
           "file": "package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -66475,11 +66673,11 @@
           "file": "package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -66498,7 +66696,7 @@
           "file": "package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -66507,11 +66705,11 @@
           "file": "package.json",
           "name": "js-yaml@>=4.0.0 <4.3.2",
           "datasource": "npm",
-          "current": "4.3.3",
+          "current": "4.4.1",
           "skip": null,
           "updates": [
             {
-              "version": "5.6.1",
+              "version": "5.6.2",
               "type": "major"
             }
           ]
@@ -66525,7 +66723,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "11.0.22",
+              "version": "11.0.31",
               "type": "major"
             }
           ]
@@ -66760,7 +66958,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "12.30.1",
+              "version": "12.31.0",
               "type": "major"
             }
           ]
@@ -66983,7 +67181,7 @@
           "file": "frontend/package.json",
           "name": "@tanstack/react-query",
           "datasource": "npm",
-          "current": "5.108.10",
+          "current": "5.109.0",
           "skip": null,
           "updates": []
         },
@@ -67162,7 +67360,7 @@
           "file": "frontend/package.json",
           "name": "react-hook-form",
           "datasource": "npm",
-          "current": "7.94.0",
+          "current": "7.95.0",
           "skip": null,
           "updates": []
         },
@@ -67189,7 +67387,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -67286,7 +67484,7 @@
           "file": "frontend/package.json",
           "name": "typescript-eslint",
           "datasource": "npm",
-          "current": "8.77.0",
+          "current": "8.79.0",
           "skip": null,
           "updates": []
         },
@@ -67359,7 +67557,7 @@
           "file": "frontend/package.json",
           "name": "@tanstack/react-query-devtools",
           "datasource": "npm",
-          "current": "5.108.10",
+          "current": "5.109.0",
           "skip": null,
           "updates": []
         },
@@ -67436,7 +67634,7 @@
               "type": "minor"
             },
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "major"
             }
           ]
@@ -67454,7 +67652,7 @@
               "type": "minor"
             },
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "major"
             }
           ]
@@ -68332,7 +68530,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -68416,7 +68614,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -68568,7 +68766,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -68656,11 +68854,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -68670,11 +68868,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -68693,7 +68891,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         }
@@ -68840,11 +69038,11 @@
           "file": ".github/workflows/build-and-publish.yml",
           "name": "pnpm",
           "datasource": "npm",
-          "current": "10.34.10",
+          "current": "10.34.11",
           "skip": null,
           "updates": [
             {
-              "version": "12.30.1",
+              "version": "12.31.0",
               "type": "major"
             }
           ]
@@ -68944,7 +69142,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -69014,7 +69212,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -69194,11 +69392,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -69208,11 +69406,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -69231,7 +69429,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         }
@@ -69496,8 +69694,8 @@
           "skip": null,
           "updates": [
             {
-              "version": "3.3.30",
-              "type": "patch"
+              "version": "3.5.0",
+              "type": "minor"
             }
           ]
         },
@@ -69683,8 +69881,8 @@
           "skip": null,
           "updates": [
             {
-              "version": "3.3.30",
-              "type": "patch"
+              "version": "3.5.0",
+              "type": "minor"
             }
           ]
         },
@@ -69879,8 +70077,8 @@
           "skip": null,
           "updates": [
             {
-              "version": "3.3.30",
-              "type": "patch"
+              "version": "3.5.0",
+              "type": "minor"
             }
           ]
         },
@@ -70168,8 +70366,8 @@
           "skip": null,
           "updates": [
             {
-              "version": "3.3.30",
-              "type": "patch"
+              "version": "3.5.0",
+              "type": "minor"
             }
           ]
         },
@@ -70588,11 +70786,11 @@
           "file": ".github/workflows/build-and-publish.yml",
           "name": "pnpm",
           "datasource": "npm",
-          "current": "10.34.10",
+          "current": "10.34.11",
           "skip": null,
           "updates": [
             {
-              "version": "12.30.1",
+              "version": "12.31.0",
               "type": "major"
             }
           ]
@@ -70712,11 +70910,11 @@
           "file": ".github/workflows/publish-dev-tag.yml",
           "name": "pnpm",
           "datasource": "npm",
-          "current": "10.34.10",
+          "current": "10.34.11",
           "skip": null,
           "updates": [
             {
-              "version": "12.30.1",
+              "version": "12.31.0",
               "type": "major"
             }
           ]
@@ -70902,7 +71100,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -70972,7 +71170,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -71166,11 +71364,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -71180,11 +71378,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -71203,7 +71401,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -71911,7 +72109,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -72049,7 +72247,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -72123,7 +72321,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -72465,7 +72663,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -72585,11 +72783,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -72599,11 +72797,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -72622,7 +72820,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -72777,7 +72975,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "10.0.0",
+              "version": "10.0.1",
               "type": "major"
             }
           ]
@@ -72809,7 +73007,7 @@
               "type": "minor"
             },
             {
-              "version": "5.114.2",
+              "version": "5.114.5",
               "type": "major"
             }
           ]
@@ -72993,7 +73191,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "29.4.15",
+              "version": "29.4.16",
               "type": "major"
             }
           ]
@@ -73116,7 +73314,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "v3.1.0",
+              "version": "v3.1.1",
               "type": "major"
             },
             {
@@ -73152,7 +73350,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "12.30.1",
+              "version": "12.31.0",
               "type": "major"
             }
           ]
@@ -73342,11 +73540,11 @@
           "file": ".github/workflows/build-and-publish.yml",
           "name": "pnpm",
           "datasource": "npm",
-          "current": "10.34.10",
+          "current": "10.34.11",
           "skip": null,
           "updates": [
             {
-              "version": "12.30.1",
+              "version": "12.31.0",
               "type": "major"
             }
           ]
@@ -73399,6 +73597,15 @@
         {
           "manager": "maven",
           "file": "pom.xml",
+          "name": "junit:junit",
+          "datasource": "maven",
+          "current": "4.13.2",
+          "skip": null,
+          "updates": []
+        },
+        {
+          "manager": "maven",
+          "file": "pom.xml",
           "name": "org.entcore:tests",
           "datasource": "maven",
           "current": "6.16.14-patched",
@@ -73441,7 +73648,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -73511,7 +73718,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -73705,11 +73912,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -73719,11 +73926,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -73742,7 +73949,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         },
@@ -74349,11 +74556,11 @@
           "file": ".github/workflows/build-and-publish.yml",
           "name": "pnpm",
           "datasource": "npm",
-          "current": "10.34.10",
+          "current": "10.34.11",
           "skip": null,
           "updates": [
             {
-              "version": "12.30.1",
+              "version": "12.31.0",
               "type": "major"
             }
           ]
@@ -74560,6 +74767,15 @@
         {
           "manager": "maven",
           "file": "pom.xml",
+          "name": "org.apache.maven.surefire:surefire-junit4",
+          "datasource": "maven",
+          "current": "${maven-surefire-plugin.version}",
+          "skip": "version-placeholder",
+          "updates": []
+        },
+        {
+          "manager": "maven",
+          "file": "pom.xml",
           "name": "org.entcore:tests",
           "datasource": "maven",
           "current": "6.16.14-patched",
@@ -74611,7 +74827,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -74685,7 +74901,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -75590,7 +75806,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -75660,7 +75876,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -76380,7 +76596,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -76522,7 +76738,7 @@
               "type": "patch"
             },
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
@@ -76623,7 +76839,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -76944,7 +77160,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "8.77.0",
+              "version": "8.79.0",
               "type": "minor"
             }
           ]
@@ -77124,11 +77340,11 @@
           "file": "frontend/package.json",
           "name": "markdown-it@>=14.0.0 <14.3.3",
           "datasource": "npm",
-          "current": "14.4.0",
+          "current": "14.5.0",
           "skip": null,
           "updates": [
             {
-              "version": "15.2.1",
+              "version": "15.3.0",
               "type": "major"
             }
           ]
@@ -77138,11 +77354,11 @@
           "file": "frontend/package.json",
           "name": "linkify-it@>=5.0.0 <5.0.2",
           "datasource": "npm",
-          "current": "5.0.4",
+          "current": "5.0.5",
           "skip": null,
           "updates": [
             {
-              "version": "6.1.2",
+              "version": "6.1.3",
               "type": "major"
             }
           ]
@@ -77161,7 +77377,7 @@
           "file": "frontend/package.json",
           "name": "prosemirror-view@>=1.0.0 <1.42.3",
           "datasource": "npm",
-          "current": "1.45.0",
+          "current": "1.46.0",
           "skip": null,
           "updates": []
         }
@@ -77633,7 +77849,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "5.108.9",
+              "version": "5.109.0",
               "type": "minor"
             }
           ]
@@ -77735,7 +77951,7 @@
           "skip": null,
           "updates": [
             {
-              "version": "18.0.4",
+              "version": "18.0.5",
               "type": "major"
             }
           ]
